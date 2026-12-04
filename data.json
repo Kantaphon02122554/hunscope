@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:16:23.722713+00:00",
+ "updated": "2026-12-04T10:52:14.714763+00:00",
  "groups": [
   {
    "title": "ดัชนี",
@@ -143,7 +143,7 @@
       "list": [
        {
         "low": 24048.25,
-        "high": 24717.02,
+        "high": 24717.03,
         "labels": [
          "Fib 61.8%",
          "SMA20",
@@ -829,7 +829,7 @@
       "target": 242.98,
       "rr": 7.1
      },
-     "pe": 16.17,
+     "pe": 16.3,
      "fpe": 9.07,
      "mcap": 3635813810176,
      "target": 239.11,
@@ -980,9 +980,9 @@
       "surprises": [
        {
         "date": "2026-10-31",
-        "estimate": 2.47,
+        "estimate": 2.48,
         "actual": 2.68,
-        "surprise": 8.5
+        "surprise": 8.1
        },
        {
         "date": "2026-07-31",
@@ -1015,8 +1015,8 @@
      },
      "news": [
       {
-       "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today",
-       "url": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html",
+       "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony",
+       "url": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-095357227.html",
        "source": "Yahoo Finance",
        "time": "2026-12-03T20:53:44Z",
        "category": "หุ้นรายตัว",
@@ -1029,24 +1029,10 @@
        ]
       },
       {
-       "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
-       "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
-       "source": "Yahoo Finance Video",
-       "time": "2026-12-03T20:11:23Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [
-        "ชิป"
-       ],
-       "symbols": [
-        "NVDA"
-       ]
-      },
-      {
-       "title": "Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony",
-       "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-faces-bruising-questions-in-chip-smuggling-testimony-191900277.html",
+       "title": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'",
+       "url": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html",
        "source": "Yahoo Finance",
-       "time": "2026-12-03T19:19:00Z",
+       "time": "2026-12-03T21:18:08Z",
        "category": "หุ้นรายตัว",
        "sent": 0,
        "topics": [
@@ -1057,10 +1043,24 @@
        ]
       },
       {
-       "title": "Why Jensen Huang's 2 main defenses don't really add up",
-       "url": "https://finance.yahoo.com/video/why-jensen-huangs-2-main-defenses-dont-really-add-up-192432991.html",
+       "title": "Nvidia admits its chips reach China: What that costs shareholders",
+       "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
        "source": "Yahoo Finance Video",
-       "time": "2026-12-03T19:24:32Z",
+       "time": "2026-12-03T22:13:02Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [
+        "ชิป"
+       ],
+       "symbols": [
+        "NVDA"
+       ]
+      },
+      {
+       "title": "Why Trump is backing away from being Jensen Huang's political shield",
+       "url": "https://finance.yahoo.com/video/why-trump-is-backing-away-from-being-jensen-huangs-political-shield-220024450.html",
+       "source": "Yahoo Finance Video",
+       "time": "2026-12-03T22:00:24Z",
        "category": "หุ้นรายตัว",
        "sent": 0,
        "topics": [],
@@ -1069,10 +1069,10 @@
        ]
       },
       {
-       "title": "Senate committee votes to subpoena Commerce Sec. Howard Lutnick if he skips hearing",
-       "url": "https://finance.yahoo.com/video/senate-committee-votes-to-subpoena-commerce-sec-howard-lutnick-if-he-skips-hearing-190330597.html",
+       "title": "What to make of Jensen Huang's admission on Chinese smuggling",
+       "url": "https://finance.yahoo.com/video/what-to-make-of-jensen-huangs-admission-on-chinese-smuggling-212531744.html",
        "source": "Yahoo Finance Video",
-       "time": "2026-12-03T19:03:30Z",
+       "time": "2026-12-03T21:25:31Z",
        "category": "หุ้นรายตัว",
        "sent": 0,
        "topics": [],
@@ -1440,10 +1440,10 @@
      },
      "news": [
       {
-       "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-       "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
-       "source": "Yahoo Finance Video",
-       "time": "2026-12-03T16:33:17Z",
+       "title": "Bill Gates warns Congress AI will soon beat people at most tasks and erase many jobs for good",
+       "url": "https://finance.yahoo.com/technology/article/bill-gates-warns-congress-ai-will-soon-beat-people-at-most-tasks-and-erase-many-jobs-for-good-080200172.html",
+       "source": "Yahoo Finance",
+       "time": "2026-12-04T08:02:00Z",
        "category": "หุ้นรายตัว",
        "sent": 0,
        "topics": [
@@ -1454,61 +1454,61 @@
        ]
       },
       {
-       "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
-       "url": "https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html",
+       "title": "3 Canadian AI Stocks To Own In December 2026",
+       "url": "https://finance.yahoo.com/technology/ai/articles/3-canadian-ai-stocks-own-101305911.html",
+       "source": "Simply Wall St.",
+       "time": "2026-12-04T10:13:05Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [
+        "AI"
+       ],
+       "symbols": [
+        "MSFT"
+       ]
+      },
+      {
+       "title": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens",
+       "url": "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html",
        "source": "Yahoo Finance",
-       "time": "2026-12-02T22:00:11Z",
+       "time": "2026-12-04T10:08:24Z",
        "category": "หุ้นรายตัว",
-       "sent": 1,
+       "sent": 0,
+       "topics": [],
+       "symbols": [
+        "MSFT"
+       ]
+      },
+      {
+       "title": "Market Chatter: Disclosures From Anthropic, OpenAI Led to US NSA's Encryption Warnings",
+       "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-disclosures-anthropic-openai-100342139.html",
+       "source": "MT Newswires",
+       "time": "2026-12-04T10:03:42Z",
+       "category": "หุ้นรายตัว",
+       "sent": -1,
        "topics": [
-        "ผลประกอบการ"
+        "AI"
        ],
        "symbols": [
         "MSFT"
        ]
       },
       {
-       "title": "Snowflake Admits It: “AI Margins Are Lower.” The Microsoft Contract Is Great News, But It Can’t Save Snowflake From a Less-Profitable Future",
-       "url": "https://www.tikr.com/blog/snowflake-admits-it-ai-margins-are-lower-the-microsoft-contract-is-great-news-but-it-cant-save-snowflake-from-a-less-profitable-future?ref=yahoofinance&tlnk=yf-261203-jh3gpr3q",
-       "source": "TIKR",
-       "time": "2026-12-03T20:35:40Z",
+       "title": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+       "source": "Yahoo Finance",
+       "time": "2026-12-04T09:04:32Z",
        "category": "หุ้นรายตัว",
-       "sent": 0,
+       "sent": -1,
        "topics": [
-        "AI",
-        "ผลประกอบการ"
+        "AI"
        ],
-       "symbols": [
-        "MSFT"
-       ]
-      },
-      {
-       "title": "Qualtrics appoints Microsoft, Amazon veteran chief customer officer",
-       "url": "https://www.customerexperiencedive.com/news/qualtrics-appoints-former-microsoft-amazon-executive-chief-customer-office/876322/",
-       "source": "CX Dive",
-       "time": "2026-12-03T20:26:00Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [],
-       "symbols": [
-        "AMZN",
-        "MSFT"
-       ]
-      },
-      {
-       "title": "Cloudflare CEO’s Ominous Cryptography Tweet Nukes Bitcoin",
-       "url": "https://app.moby.co/home/news/news-cloudflare-ceos-ominous-cryptography-tweet-nukes-bitcoin?utm_source=yahoo_finance&utm_medium=rss",
-       "source": "Moby",
-       "time": "2026-12-03T19:34:47Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [],
        "symbols": [
         "MSFT"
        ]
       }
      ],
-     "news_score": 1
+     "news_score": -2
     },
     {
      "symbol": "AAPL",
@@ -1683,7 +1683,7 @@
       "target": 360.83,
       "rr": 0.8
      },
-     "pe": 38.62,
+     "pe": 39.06,
      "fpe": 32.81,
      "mcap": 5040487530496,
      "target": 347.36,
@@ -1884,36 +1884,10 @@
        ]
       },
       {
-       "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-       "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
-       "source": "Yahoo Finance Video",
-       "time": "2026-12-03T16:33:17Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [
-        "AI"
-       ],
-       "symbols": [
-        "AAPL"
-       ]
-      },
-      {
-       "title": "Apple's new iPhone Duo is already showing cracking signs",
-       "url": "https://finance.yahoo.com/video/apples-new-iphone-duo-is-already-showing-cracking-signs-150705968.html",
-       "source": "Yahoo Finance Video",
-       "time": "2026-12-03T15:07:05Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [],
-       "symbols": [
-        "AAPL"
-       ]
-      },
-      {
-       "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
-       "url": "https://www.fool.com/investing/2026/12/03/what-will-greg-abel-do-with-berkshire-hathaway-s-usd377-4-billion-cash-pile-after-warren-buffett/",
+       "title": "1 Stat That Makes Apple Hard to Ignore This December",
+       "url": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/",
        "source": "Motley Fool",
-       "time": "2026-12-03T20:35:01Z",
+       "time": "2026-12-04T10:05:02Z",
        "category": "หุ้นรายตัว",
        "sent": 0,
        "topics": [],
@@ -1922,19 +1896,43 @@
        ]
       },
       {
-       "title": "Dave Ramsey Knows People Who Sold Their Companies to Warren Buffett. Here's What Buffett Did Next",
-       "url": "https://finance.yahoo.com/small-business/articles/dave-ramsey-knows-people-sold-195013565.html",
-       "source": "Benzinga",
-       "time": "2026-12-03T19:50:13Z",
+       "title": "George Soros, Berkshire Hathaway and Another Famous Investor Own Apple. Here’s Who Sold Recently",
+       "url": "https://www.tikr.com/blog/george-soros-berkshire-hathaway-and-another-famous-investor-own-apple-heres-who-sold-recently?ref=yahoofinance&tlnk=yf-261204-v66v5f22",
+       "source": "TIKR",
+       "time": "2026-12-04T08:57:29Z",
        "category": "หุ้นรายตัว",
        "sent": 0,
+       "topics": [],
+       "symbols": [
+        "AAPL"
+       ]
+      },
+      {
+       "title": "Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-31-061518354.html",
+       "source": "Simply Wall St.",
+       "time": "2026-12-04T06:15:18Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [],
+       "symbols": [
+        "AAPL"
+       ]
+      },
+      {
+       "title": "MP Materials Sees Robotics Demand Grow as China Export Curbs Drive Magnet Supply Concerns",
+       "url": "https://www.marketbeat.com/instant-alerts/event-mp-materials-sees-robotics-demand-grow-as-china-export-curbs-drive-magnet-supply-concerns-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance",
+       "source": "MarketBeat",
+       "time": "2026-12-04T05:12:29Z",
+       "category": "หุ้นรายตัว",
+       "sent": -1,
        "topics": [],
        "symbols": [
         "AAPL"
        ]
       }
      ],
-     "news_score": 0
+     "news_score": -1
     },
     {
      "symbol": "GOOGL",
@@ -2129,7 +2127,7 @@
        {
         "group": "growth",
         "name": "กำไรโต YoY",
-        "value": "-25.0%",
+        "value": "-26.0%",
         "text": "กำไรลดลง",
         "score": -1
        },
@@ -2292,34 +2290,24 @@
      },
      "news": [
       {
-       "title": "Alphabet: Stock to Avoid or Once-in-a-Decade Buying Opportunity?",
-       "url": "https://www.fool.com/investing/2026/12/03/alphabet-stock-to-avoid-or-once-in-a-decade-buying-opportunity/",
-       "source": "Motley Fool",
-       "time": "2026-12-03T21:05:01Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [],
-       "symbols": [
-        "GOOGL"
-       ]
-      },
-      {
-       "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
-       "url": "https://www.fool.com/investing/2026/12/03/what-will-greg-abel-do-with-berkshire-hathaway-s-usd377-4-billion-cash-pile-after-warren-buffett/",
-       "source": "Motley Fool",
-       "time": "2026-12-03T20:35:01Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [],
-       "symbols": [
-        "GOOGL"
-       ]
-      },
-      {
-       "title": "Why Is Alphabet (GOOGL) Spending $17 Billion On A Georgia Data Center?",
-       "url": "https://finance.yahoo.com/technology/articles/why-alphabet-googl-spending-17-201439570.html",
+       "title": "3 Canadian AI Stocks To Own In December 2026",
+       "url": "https://finance.yahoo.com/technology/ai/articles/3-canadian-ai-stocks-own-101305911.html",
        "source": "Simply Wall St.",
-       "time": "2026-12-03T20:14:39Z",
+       "time": "2026-12-04T10:13:05Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [
+        "AI"
+       ],
+       "symbols": [
+        "GOOGL"
+       ]
+      },
+      {
+       "title": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens",
+       "url": "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html",
+       "source": "Yahoo Finance",
+       "time": "2026-12-04T10:08:24Z",
        "category": "หุ้นรายตัว",
        "sent": 0,
        "topics": [],
@@ -2328,38 +2316,45 @@
        ]
       },
       {
-       "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
-       "url": "https://247wallst.com/investing/2026/12/03/jim-cramer-picks-micron-over-sk-hynix-as-both-rise-5-sandisk-surges-11/",
-       "source": "24/7 Wall St.",
-       "time": "2026-12-03T20:11:29Z",
+       "title": "1 Stat That Makes Apple Hard to Ignore This December",
+       "url": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/",
+       "source": "Motley Fool",
+       "time": "2026-12-04T10:05:02Z",
        "category": "หุ้นรายตัว",
-       "sent": 1,
-       "topics": [
-        "ชิป"
-       ],
+       "sent": 0,
+       "topics": [],
        "symbols": [
-        "GOOGL",
-        "MU",
-        "SNDK"
+        "AAPL",
+        "GOOGL"
        ]
       },
       {
-       "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
-       "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
-       "source": "Yahoo Finance Video",
-       "time": "2026-12-03T20:11:23Z",
+       "title": "Market Chatter: Alphabet's Saudi Data Centers Secure Political Violence Insurance Ahead of Refinancing",
+       "url": "https://finance.yahoo.com/technology/articles/market-chatter-alphabet-apos-saudi-095520518.html",
+       "source": "MT Newswires",
+       "time": "2026-12-04T09:55:20Z",
        "category": "หุ้นรายตัว",
        "sent": 0,
-       "topics": [
-        "ชิป"
-       ],
+       "topics": [],
+       "symbols": [
+        "GOOGL"
+       ]
+      },
+      {
+       "title": "Elon Musk Just Delivered Some Very Good News for SpaceX Stock. But There's a Catch.",
+       "url": "https://www.fool.com/investing/2026/12/04/elon-musk-just-delivered-some-very-good-news-for-spacex-stock-but-there-s-a-catch/",
+       "source": "Motley Fool",
+       "time": "2026-12-04T07:50:02Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [],
        "symbols": [
         "GOOGL",
-        "NVDA"
+        "SPCX"
        ]
       }
      ],
-     "news_score": 1
+     "news_score": 0
     },
     {
      "symbol": "META",
@@ -2719,6 +2714,21 @@
      },
      "news": [
       {
+       "title": "Nvidia admits its chips reach China: What that costs shareholders",
+       "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
+       "source": "Yahoo Finance Video",
+       "time": "2026-12-03T22:13:02Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [
+        "ชิป"
+       ],
+       "symbols": [
+        "META",
+        "NVDA"
+       ]
+      },
+      {
        "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
        "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
        "source": "Yahoo Finance Video",
@@ -2748,40 +2758,24 @@
        ]
       },
       {
-       "title": "Market Sell-Off: 2 Consumer Tech Giants Trading Below 20 Times Forward Earnings",
-       "url": "https://www.fool.com/investing/2026/12/03/market-sell-off-2-consumer-tech-giants-trading-below-20-times-forward-earnings/",
-       "source": "Motley Fool",
-       "time": "2026-12-03T20:50:02Z",
-       "category": "หุ้นรายตัว",
-       "sent": -1,
-       "topics": [
-        "ผลประกอบการ"
-       ],
-       "symbols": [
-        "META"
-       ]
-      },
-      {
-       "title": "This Jeff Bezos Quote Shows Why Agentic AI Shopping Is Taking Off. Which Stocks Will Win?",
-       "url": "https://www.fool.com/investing/2026/12/03/this-jeff-bezos-quote-shows-why-agentic-ai-shopping-is-taking-off-which-stocks-will-win/",
-       "source": "Motley Fool",
-       "time": "2026-12-03T19:50:02Z",
+       "title": "Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning",
+       "url": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-goldman-scotiabank-see-bargains-in-mu-and-meta-stocks-while-tmus-faces-a-starlink-reckoning/cN54sU0R9rF",
+       "source": "Stocktwits",
+       "time": "2026-12-04T10:11:54Z",
        "category": "หุ้นรายตัว",
        "sent": 0,
-       "topics": [
-        "AI"
-       ],
+       "topics": [],
        "symbols": [
         "META"
        ]
       },
       {
-       "title": "BofA calls MongoDB stock 'good but not good enough' after beat",
-       "url": "https://www.thestreet.com/investing/bofa-mongodb-stock-good-not-good-enough",
-       "source": "TheStreet",
-       "time": "2026-12-03T19:37:27Z",
+       "title": "Zelestra secures $754m financing for three Texas solar projects",
+       "url": "https://www.power-technology.com/news/zelestra-754m-financing-texas-solar-projects/",
+       "source": "Power Technology",
+       "time": "2026-12-04T08:15:22Z",
        "category": "หุ้นรายตัว",
-       "sent": 1,
+       "sent": 0,
        "topics": [],
        "symbols": [
         "META"
@@ -3164,68 +3158,65 @@
        ]
       },
       {
-       "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028?",
-       "url": "https://247wallst.com/investing/2026/12/03/taiwan-semiconductor-is-up-24-this-year-can-tsm-stock-hit-wall-streets-590-target-by-2028/",
-       "source": "24/7 Wall St.",
-       "time": "2026-12-03T19:12:44Z",
+       "title": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
+       "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html",
+       "source": "Investing.com",
+       "time": "2026-12-04T10:42:10Z",
        "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [
-        "ชิป"
-       ],
-       "symbols": [
-        "AVGO",
-        "TSM"
-       ]
-      },
-      {
-       "title": "Broadcom vs. NVIDIA: One AI Giant May Offer Investors a Better Opportunity Heading Into 2027",
-       "url": "https://www.fool.com/coverage/better-buy/2026/12/03/broadcom-vs-nvidia-one-ai-giant-may-offer-investors-a-better-opportunity-heading-into-2027/",
-       "source": "Motley Fool",
-       "time": "2026-12-03T18:12:17Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
+       "sent": -1,
        "topics": [
         "AI",
-        "ชิป"
+        "ชิป",
+        "ผลประกอบการ"
        ],
        "symbols": [
         "AVGO"
        ]
       },
       {
-       "title": "Nvidia stock trims losses as Jensen Huang appears before Congress, rest of chip sector rallies",
-       "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-ahead-of-jensen-huangs-testimony-before-congress-143542251.html",
-       "source": "Yahoo Finance",
-       "time": "2026-12-03T13:00:03Z",
+       "title": "Wall St futures retreat as OpenAI report rekindles AI concerns",
+       "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html",
+       "source": "Reuters",
+       "time": "2026-12-04T10:37:40Z",
        "category": "หุ้นรายตัว",
-       "sent": 1,
+       "sent": -1,
        "topics": [
-        "ชิป"
+        "AI"
        ],
        "symbols": [
-        "AVGO",
-        "NVDA"
+        "AVGO"
        ]
       },
       {
-       "title": "Broadcom Promised $21.7 Billion in AI Sales. December 9 Will Show If Google Worries Were Overdone",
-       "url": "https://www.tikr.com/blog/broadcom-promised-21-7-billion-in-ai-sales-december-9-will-show-if-google-worries-were-overdone?ref=yahoofinance&tlnk=yf-261203-jxw34v8r",
-       "source": "TIKR",
-       "time": "2026-12-03T16:20:37Z",
+       "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+       "url": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW",
+       "source": "Stocktwits",
+       "time": "2026-12-04T06:10:13Z",
        "category": "หุ้นรายตัว",
-       "sent": 0,
+       "sent": -1,
        "topics": [
         "AI",
         "ชิป"
        ],
        "symbols": [
-        "AVGO",
-        "GOOGL"
+        "AMD",
+        "AVGO"
+       ]
+      },
+      {
+       "title": "With the World's Biggest Tech Stocks Down as Much as 57%, Here's What the Most Popular Market Indicators Are Signaling",
+       "url": "https://www.fool.com/investing/2026/12/03/with-the-world-s-biggest-tech-stocks-down-as-much-as-57-here-s-what-the-most-popular-market-indicators-are-signaling/",
+       "source": "Motley Fool",
+       "time": "2026-12-04T04:31:20Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [],
+       "symbols": [
+        "AVGO"
        ]
       }
      ],
-     "news_score": 1
+     "news_score": -3
     },
     {
      "symbol": "AMD",
@@ -3365,7 +3356,7 @@
       "list": [
        {
         "low": 389.06,
-        "high": 493.5,
+        "high": 493.51,
         "labels": [
          "Fib 61.8%",
          "SMA20",
@@ -3385,9 +3376,9 @@
         "dist_pct": 21.8
        }
       ],
-      "atr": 43.47,
+      "atr": 43.48,
       "bars": 251,
-      "break": 345.59,
+      "break": 345.58,
       "target": 658.52,
       "rr": 1.2
      },
@@ -3592,63 +3583,66 @@
        ]
       },
       {
-       "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
-       "source": "Reuters",
-       "time": "2026-12-03T21:00:30Z",
+       "title": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
+       "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html",
+       "source": "Investing.com",
+       "time": "2026-12-04T10:42:10Z",
        "category": "หุ้นรายตัว",
-       "sent": 0,
+       "sent": -1,
        "topics": [
-        "ชิป"
-       ],
-       "symbols": [
-        "AMD",
-        "NVDA"
-       ]
-      },
-      {
-       "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html",
-       "source": "Simply Wall St.",
-       "time": "2026-12-03T19:08:25Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [
-        "ชิป"
+        "AI",
+        "ชิป",
+        "ผลประกอบการ"
        ],
        "symbols": [
         "AMD"
        ]
       },
       {
-       "title": "Key takeaways from Nvidia CEO Jensen Huang's day on Capitol Hill",
-       "url": "https://finance.yahoo.com/video/key-takeaways-from-nvidia-ceo-jensen-huangs-day-on-capitol-hill-185111735.html",
-       "source": "Yahoo Finance Video",
-       "time": "2026-12-03T18:51:11Z",
+       "title": "Wall St futures retreat as OpenAI report rekindles AI concerns",
+       "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html",
+       "source": "Reuters",
+       "time": "2026-12-04T10:37:40Z",
        "category": "หุ้นรายตัว",
-       "sent": 0,
+       "sent": -1,
        "topics": [
-        "ชิป"
+        "AI"
        ],
        "symbols": [
-        "AMD",
-        "NVDA"
+        "AMD"
        ]
       },
       {
-       "title": "⚡Flash Heard: Encryption Worries Drive a Rally for Defenders",
-       "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/-flash-heard-encryption-worries-drive-a-rally-for-defenders-DHDXcjIkbtDxzBpRAHKh?siteid=yhoof2&yptr=yahoo",
-       "source": "The Wall Street Journal",
-       "time": "2026-12-03T18:15:08Z",
+       "title": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+       "source": "Yahoo Finance",
+       "time": "2026-12-04T09:04:32Z",
        "category": "หุ้นรายตัว",
-       "sent": 1,
-       "topics": [],
+       "sent": -1,
+       "topics": [
+        "AI"
+       ],
+       "symbols": [
+        "AMD"
+       ]
+      },
+      {
+       "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+       "url": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW",
+       "source": "Stocktwits",
+       "time": "2026-12-04T06:10:13Z",
+       "category": "หุ้นรายตัว",
+       "sent": -1,
+       "topics": [
+        "AI",
+        "ชิป"
+       ],
        "symbols": [
         "AMD"
        ]
       }
      ],
-     "news_score": 1
+     "news_score": -4
     },
     {
      "symbol": "TSM",
@@ -3821,14 +3815,14 @@
       "target": 487.47,
       "rr": 3.1
      },
-     "pe": 24.37,
+     "pe": 24.01,
      "fpe": 16.06,
      "mcap": 1950373117952,
      "target": 590.09,
      "targetLow": 440.0,
      "targetHigh": 1000.0,
      "nAnalysts": 20,
-     "rec": "strong_buy",
+     "rec": "none",
      "fund": {
       "currency": "TWD",
       "quality": "คุณภาพดี",
@@ -3917,13 +3911,6 @@
         "value": "+56.9%",
         "text": "เป้าหมายสูงกว่าราคาพอสมควร",
         "score": 1
-       },
-       {
-        "group": "analyst",
-        "name": "ความเห็นนักวิเคราะห์ส่วนใหญ่",
-        "value": "ซื้อแรง",
-        "text": "",
-        "score": 1
        }
       ],
       "quarters": [
@@ -4007,10 +3994,10 @@
      },
      "news": [
       {
-       "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028?",
-       "url": "https://247wallst.com/investing/2026/12/03/taiwan-semiconductor-is-up-24-this-year-can-tsm-stock-hit-wall-streets-590-target-by-2028/",
-       "source": "24/7 Wall St.",
-       "time": "2026-12-03T19:12:44Z",
+       "title": "Market Chatter: Taiwan Semiconductor Manufacturing to Reassess Taiwan Expansion Sites Following Longtan Park Approval",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-taiwan-semiconductor-manufacturing-093507597.html",
+       "source": "MT Newswires",
+       "time": "2026-12-04T09:35:07Z",
        "category": "หุ้นรายตัว",
        "sent": 0,
        "topics": [
@@ -4021,42 +4008,42 @@
        ]
       },
       {
-       "title": "Trump Set to Attend Chip-Plant Groundbreaking Friday",
-       "url": "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026/card/trump-set-to-attend-chip-plant-groundbreaking-friday-cn8S5bGwXcgF4y7u41Jt?siteid=yhoof2&yptr=yahoo",
-       "source": "The Wall Street Journal",
-       "time": "2026-12-03T18:55:51Z",
+       "title": "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-salesforce-074600231.html",
+       "source": "Zacks",
+       "time": "2026-12-04T07:46:00Z",
        "category": "หุ้นรายตัว",
        "sent": 0,
        "topics": [
         "ชิป"
        ],
        "symbols": [
+        "CRM",
         "TSM"
        ]
       },
       {
-       "title": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing",
-       "url": "https://247wallst.com/investing/2026/12/03/amd-rises-6-intel-advances-4-as-chip-traders-pick-winners-nvidia-dips-as-jensen-huang-faces-senate-hearing/",
-       "source": "24/7 Wall St.",
-       "time": "2026-12-03T16:05:59Z",
-       "category": "หุ้นรายตัว",
-       "sent": 1,
-       "topics": [
-        "ชิป"
-       ],
-       "symbols": [
-        "AMD",
-        "INTC",
-        "TSM"
-       ]
-      },
-      {
-       "title": "UBS Sees Full US-China Tech Decoupling As Unlikely Amid Nvidia AI Chip Scrutiny, Favors Select Tech Leaders",
-       "url": "https://stocktwits.com/news-articles/markets/equity/ubs-sees-full-us-china-tech-decoupling-as-unlikely-amid-nvidia-ai-chip-scrutiny-favors-select-tech-leaders/cN55twsR9AI",
+       "title": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
+       "url": "https://stocktwits.com/news-articles/markets/equity/amazon-reportedly-eyes-samsung-and-skhy-for-trainium4-analyst-sees-tsmc-moment-in-memory-s-next-downturn/cN548nFR9rS",
        "source": "Stocktwits",
-       "time": "2026-12-03T15:15:20Z",
+       "time": "2026-12-04T07:31:42Z",
        "category": "หุ้นรายตัว",
        "sent": 0,
+       "topics": [
+        "ชิป"
+       ],
+       "symbols": [
+        "AMZN",
+        "TSM"
+       ]
+      },
+      {
+       "title": "“The Entire AI Bubble Rests on Nvidia” Selling $670 Billion of GPUs Next Year, Warns Ed Zitron",
+       "url": "https://www.tikr.com/blog/the-entire-ai-bubble-rests-on-nvidia-selling-670-billion-of-gpus-next-year-warns-ed-zitron?ref=yahoofinance&tlnk=yf-261204-h2xv2mhh",
+       "source": "TIKR",
+       "time": "2026-12-04T04:27:32Z",
+       "category": "หุ้นรายตัว",
+       "sent": -1,
        "topics": [
         "AI",
         "ชิป"
@@ -4067,19 +4054,22 @@
        ]
       },
       {
-       "title": "Buy 5 Big Data Behemoths to Strengthen Your Portfolio in December",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/buy-5-big-data-behemoths-140500883.html",
-       "source": "Zacks",
-       "time": "2026-12-03T14:05:00Z",
+       "title": "Nvidia admits its chips reach China: What that costs shareholders",
+       "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
+       "source": "Yahoo Finance Video",
+       "time": "2026-12-03T22:13:02Z",
        "category": "หุ้นรายตัว",
        "sent": 0,
-       "topics": [],
+       "topics": [
+        "ชิป"
+       ],
        "symbols": [
+        "NVDA",
         "TSM"
        ]
       }
      ],
-     "news_score": 1
+     "news_score": -1
     },
     {
      "symbol": "MU",
@@ -4243,7 +4233,7 @@
       "target": 1254.61,
       "rr": 3.4
      },
-     "pe": 10.24,
+     "pe": 9.68,
      "fpe": 3.73,
      "mcap": 863798427648,
      "target": 1499.69,
@@ -4429,79 +4419,77 @@
      },
      "news": [
       {
-       "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
-       "source": "Reuters",
-       "time": "2026-12-03T21:00:30Z",
+       "title": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
+       "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html",
+       "source": "Investing.com",
+       "time": "2026-12-04T10:42:10Z",
+       "category": "หุ้นรายตัว",
+       "sent": -1,
+       "topics": [
+        "AI",
+        "ชิป",
+        "ผลประกอบการ"
+       ],
+       "symbols": [
+        "MU"
+       ]
+      },
+      {
+       "title": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks",
+       "url": "https://www.fool.com/investing/2026/12/04/president-trump-team-buys-2-popular-ai-stocks/",
+       "source": "Motley Fool",
+       "time": "2026-12-04T10:17:01Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [
+        "AI"
+       ],
+       "symbols": [
+        "MU"
+       ]
+      },
+      {
+       "title": "Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning",
+       "url": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-goldman-scotiabank-see-bargains-in-mu-and-meta-stocks-while-tmus-faces-a-starlink-reckoning/cN54sU0R9rF",
+       "source": "Stocktwits",
+       "time": "2026-12-04T10:11:54Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [],
+       "symbols": [
+        "MU"
+       ]
+      },
+      {
+       "title": "Micron Has Slid Since Its June High: Why Goldman Sachs Finally Sees 45% Upside",
+       "url": "https://www.tikr.com/blog/micron-has-slid-since-its-june-high-why-goldman-sachs-finally-sees-45-upside?ref=yahoofinance&tlnk=yf-261204-82495mjx",
+       "source": "TIKR",
+       "time": "2026-12-04T10:05:26Z",
        "category": "หุ้นรายตัว",
        "sent": 0,
        "topics": [
         "ชิป"
        ],
        "symbols": [
-        "MU",
-        "NVDA"
-       ]
-      },
-      {
-       "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
-       "url": "https://247wallst.com/investing/2026/12/03/jim-cramer-picks-micron-over-sk-hynix-as-both-rise-5-sandisk-surges-11/",
-       "source": "24/7 Wall St.",
-       "time": "2026-12-03T20:11:29Z",
-       "category": "หุ้นรายตัว",
-       "sent": 1,
-       "topics": [
-        "ชิป"
-       ],
-       "symbols": [
-        "MU",
-        "SNDK"
-       ]
-      },
-      {
-       "title": "Micron Stock Gets an Upgrade From Goldman. Why the Memory Boom Will Roll On.",
-       "url": "https://www.barrons.com/articles/micron-stock-memory-prices-859441c2?siteid=yhoof2&yptr=yahoo",
-       "source": "Barrons.com",
-       "time": "2026-12-03T19:06:00Z",
-       "category": "หุ้นรายตัว",
-       "sent": 1,
-       "topics": [
-        "ชิป"
-       ],
-       "symbols": [
         "MU"
        ]
       },
       {
-       "title": "Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding “Despite a Reversal in Investor Sentiment”",
-       "url": "https://www.tikr.com/blog/micron-soars-5-on-goldman-upgrade-analyst-sees-demand-holding-despite-a-reversal-in-investor-sentiment?ref=yahoofinance&tlnk=yf-261203-vvxw263c",
-       "source": "TIKR",
-       "time": "2026-12-03T18:37:42Z",
+       "title": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+       "source": "Yahoo Finance",
+       "time": "2026-12-04T09:04:32Z",
        "category": "หุ้นรายตัว",
-       "sent": 1,
+       "sent": -1,
        "topics": [
-        "ชิป"
-       ],
-       "symbols": [
-        "MU"
-       ]
-      },
-      {
-       "title": "ASE Technology Soars 5%, Amkor Up 5% as Chip Stocks Rebound",
-       "url": "https://www.tikr.com/blog/ase-technology-soars-5-amkor-up-5-as-chip-stocks-rebound?ref=yahoofinance&tlnk=yf-261203-gv8cvq98",
-       "source": "TIKR",
-       "time": "2026-12-03T18:15:04Z",
-       "category": "หุ้นรายตัว",
-       "sent": 1,
-       "topics": [
-        "ชิป"
+        "AI"
        ],
        "symbols": [
         "MU"
        ]
       }
      ],
-     "news_score": 4
+     "news_score": -2
     },
     {
      "symbol": "AMZN",
@@ -4877,24 +4865,10 @@
        ]
       },
       {
-       "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-       "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
-       "source": "Yahoo Finance Video",
-       "time": "2026-12-03T16:33:17Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [
-        "AI"
-       ],
-       "symbols": [
-        "AMZN"
-       ]
-      },
-      {
-       "title": "Why AWS, not Prime packages, could power Amazon stock in 2027",
-       "url": "https://finance.yahoo.com/technology/article/why-aws-not-prime-packages-could-power-amazon-stock-in-2027-155804357.html",
+       "title": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens",
+       "url": "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html",
        "source": "Yahoo Finance",
-       "time": "2026-12-03T15:58:04Z",
+       "time": "2026-12-04T10:08:24Z",
        "category": "หุ้นรายตัว",
        "sent": 0,
        "topics": [],
@@ -4903,34 +4877,46 @@
        ]
       },
       {
-       "title": "What to know about Amazon's new open-source AI model 'Ergo'",
-       "url": "https://finance.yahoo.com/video/what-to-know-about-amazons-new-open-source-ai-model-ergo-142806789.html",
-       "source": "Yahoo Finance Video",
-       "time": "2026-12-03T14:28:06Z",
+       "title": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
+       "url": "https://stocktwits.com/news-articles/markets/equity/amazon-reportedly-eyes-samsung-and-skhy-for-trainium4-analyst-sees-tsmc-moment-in-memory-s-next-downturn/cN548nFR9rS",
+       "source": "Stocktwits",
+       "time": "2026-12-04T07:31:42Z",
        "category": "หุ้นรายตัว",
        "sent": 0,
        "topics": [
-        "AI"
+        "ชิป"
        ],
        "symbols": [
-        "AMZN"
+        "AMZN",
+        "TSM"
        ]
       },
       {
-       "title": "Why Amazon, Nvidia, and Google are giving away AI models for free",
-       "url": "https://finance.yahoo.com/video/why-amazon-nvidia-and-google-are-giving-away-ai-models-for-free-142305921.html",
-       "source": "Yahoo Finance Video",
-       "time": "2026-12-03T14:23:05Z",
+       "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+       "url": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW",
+       "source": "Stocktwits",
+       "time": "2026-12-04T06:10:13Z",
        "category": "หุ้นรายตัว",
-       "sent": 0,
+       "sent": -1,
        "topics": [
         "AI",
         "ชิป"
        ],
        "symbols": [
-        "AMZN",
-        "GOOGL",
-        "NVDA"
+        "AMD",
+        "AMZN"
+       ]
+      },
+      {
+       "title": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
+       "url": "https://www.cryptoprowl.com/releases/01-quantum-says-its-quantum-safe-products-are-ready-as-nsa-urges-faster-encryption-upgrades-8214",
+       "source": "CryptoProwl",
+       "time": "2026-12-04T04:58:00Z",
+       "category": "หุ้นรายตัว",
+       "sent": 1,
+       "topics": [],
+       "symbols": [
+        "AMZN"
        ]
       }
      ],
@@ -5100,9 +5086,9 @@
      "pe": 33.67,
      "fpe": 21.37,
      "mcap": 527336243200,
-     "target": 2070.06,
-     "targetLow": 837.09,
-     "targetHigh": 2845.08,
+     "target": 2065.81,
+     "targetLow": 835.37,
+     "targetHigh": 2839.24,
      "nAnalysts": 16,
      "rec": "strong_buy",
      "fund": {
@@ -5190,7 +5176,7 @@
        {
         "group": "analyst",
         "name": "ส่วนต่างถึงราคาเป้าหมายเฉลี่ย",
-        "value": "+51.3%",
+        "value": "+51.0%",
         "text": "เป้าหมายสูงกว่าราคาพอสมควร",
         "score": 1
        },
@@ -5283,6 +5269,61 @@
      },
      "news": [
       {
+       "title": "Europe's STOXX 600 muted ahead of US jobs data; AI growth doubts hit tech",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-tech-weakness-081030034.html",
+       "source": "Reuters",
+       "time": "2026-12-04T10:02:57Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [
+        "AI"
+       ],
+       "symbols": [
+        "ASML"
+       ]
+      },
+      {
+       "title": "Update: Market Chatter: ASML Reduces Planned Job Cuts at Dutch Tech Unit",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-asml-reduces-planned-094016380.html",
+       "source": "MT Newswires",
+       "time": "2026-12-04T09:40:16Z",
+       "category": "หุ้นรายตัว",
+       "sent": -1,
+       "topics": [
+        "ชิป"
+       ],
+       "symbols": [
+        "ASML"
+       ]
+      },
+      {
+       "title": "European Markets Open Mixed, FTSE 100 Continues Record Run",
+       "url": "https://www.wsj.com/finance/stocks/asian-stocks-rally-need-fundamentals-beyond-buybacks-support-measures-ca8bdc4b?siteid=yhoof2&yptr=yahoo",
+       "source": "The Wall Street Journal",
+       "time": "2026-12-04T08:38:00Z",
+       "category": "หุ้นรายตัว",
+       "sent": 1,
+       "topics": [],
+       "symbols": [
+        "ASML"
+       ]
+      },
+      {
+       "title": "ASML Holding (NasdaqGS:ASML) Is Investing €1.3 Billion To Expand Into AI",
+       "url": "https://finance.yahoo.com/technology/ai/articles/asml-holding-nasdaqgs-asml-investing-081208665.html",
+       "source": "Simply Wall St.",
+       "time": "2026-12-04T08:12:08Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [
+        "AI",
+        "ชิป"
+       ],
+       "symbols": [
+        "ASML"
+       ]
+      },
+      {
        "title": "Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials",
        "url": "https://247wallst.com/investing/2026/12/03/chip-equipment-stocks-just-got-a-big-2027-forecast-from-applied-materials/",
        "source": "24/7 Wall St.",
@@ -5294,63 +5335,6 @@
        ],
        "symbols": [
         "AMAT",
-        "ASML"
-       ]
-      },
-      {
-       "title": "Lam Research Soars 6% on Bullish Goldman Outlook: Analyst Calls Chip Equipment “the Key Segment”",
-       "url": "https://www.tikr.com/blog/lam-research-soars-6-on-bullish-goldman-outlook-analyst-calls-chip-equipment-the-key-segment?ref=yahoofinance&tlnk=yf-261203-pjgv9834",
-       "source": "TIKR",
-       "time": "2026-12-03T18:04:34Z",
-       "category": "หุ้นรายตัว",
-       "sent": 1,
-       "topics": [
-        "ชิป"
-       ],
-       "symbols": [
-        "ASML",
-        "LRCX"
-       ]
-      },
-      {
-       "title": "UBS Sees Full US-China Tech Decoupling As Unlikely Amid Nvidia AI Chip Scrutiny, Favors Select Tech Leaders",
-       "url": "https://stocktwits.com/news-articles/markets/equity/ubs-sees-full-us-china-tech-decoupling-as-unlikely-amid-nvidia-ai-chip-scrutiny-favors-select-tech-leaders/cN55twsR9AI",
-       "source": "Stocktwits",
-       "time": "2026-12-03T15:15:20Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [
-        "AI",
-        "ชิป"
-       ],
-       "symbols": [
-        "ASML",
-        "NVDA"
-       ]
-      },
-      {
-       "title": "Can AMAT's EPIC Center Collaborations Strengthen Its Technology Edge?",
-       "url": "https://finance.yahoo.com/technology/articles/amats-epic-center-collaborations-strengthen-145300206.html",
-       "source": "Zacks",
-       "time": "2026-12-03T14:53:00Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [],
-       "symbols": [
-        "ASML"
-       ]
-      },
-      {
-       "title": "Update: Market Chatter: ASML's China Exports at Risk as Dutch Lawmakers Oppose US Bill",
-       "url": "https://finance.yahoo.com/economy/policy/articles/market-chatter-asml-apos-china-143551756.html",
-       "source": "MT Newswires",
-       "time": "2026-12-03T14:35:51Z",
-       "category": "หุ้นรายตัว",
-       "sent": -1,
-       "topics": [
-        "ชิป"
-       ],
-       "symbols": [
         "ASML"
        ]
       }
@@ -6063,6 +6047,32 @@
      },
      "news": [
       {
+       "title": "Tesla leaves shareholders in the dark on potential SpaceX merger",
+       "url": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html",
+       "source": "Yahoo Finance",
+       "time": "2026-12-03T22:58:48Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [],
+       "symbols": [
+        "SPCX",
+        "TSLA"
+       ]
+      },
+      {
+       "title": "Tesla Chair on SpaceX merger talks: ‘We have not yet reached agreement’",
+       "url": "https://finance.yahoo.com/video/tesla-chair-on-spacex-merger-talks-we-have-not-yet-reached-agreement-212350338.html",
+       "source": "Yahoo Finance Video",
+       "time": "2026-12-03T21:23:50Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [],
+       "symbols": [
+        "SPCX",
+        "TSLA"
+       ]
+      },
+      {
        "title": "Tesla and SpaceX could merge by Christmas: Report",
        "url": "https://finance.yahoo.com/technology/article/tesla-and-spacex-could-merge-by-christmas-report-163813606.html",
        "source": "Yahoo Finance",
@@ -6076,36 +6086,10 @@
        ]
       },
       {
-       "title": "Tesla shareholder meeting: Will Elon Musk discuss SpaceX merger?",
-       "url": "https://finance.yahoo.com/video/tesla-shareholder-meeting-will-elon-musk-discuss-spacex-merger-144132288.html",
-       "source": "Yahoo Finance Video",
-       "time": "2026-12-03T14:41:32Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [],
-       "symbols": [
-        "SPCX",
-        "TSLA"
-       ]
-      },
-      {
-       "title": "Tesla’s Annual Meeting: Don’t Expect Much SpaceX Merger Talk, Barclays Says",
-       "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/tesla-s-annual-meeting-don-t-expect-much-spacex-merger-talk-barclays-says-kbf1nk5AV9udZ1Prq0dT?siteid=yhoof2&yptr=yahoo",
-       "source": "The Wall Street Journal",
-       "time": "2026-12-03T20:49:58Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [],
-       "symbols": [
-        "SPCX",
-        "TSLA"
-       ]
-      },
-      {
-       "title": "Rocket Lab Stock Is Down Over 60% From Its Peak, but Customers Are Paying More to Wait in Line",
-       "url": "https://www.fool.com/investing/2026/12/03/rocket-lab-stock-is-down-over-60-from-its-peak-but-customers-are-paying-more-to-wait-in-line/",
-       "source": "Motley Fool",
-       "time": "2026-12-03T20:45:02Z",
+       "title": "Asked to Buy the Bitcoin Dip, Elon Musk Calls BTC ‘Extremely Good Engineered Scarcity’",
+       "url": "https://unchainedcrypto.com/asked-to-buy-the-bitcoin-dip-elon-musk-calls-btc-extremely-good-engineered-scarcity/",
+       "source": "Unchained",
+       "time": "2026-12-04T10:00:50Z",
        "category": "หุ้นรายตัว",
        "sent": 0,
        "topics": [],
@@ -6114,26 +6098,26 @@
        ]
       },
       {
-       "title": "China’s New Space Weapon Just Put These 5 U.S. Defense Stocks in the Crosshairs for Massive Growth",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/china-space-weapon-just-put-203548545.html",
-       "source": "Insider Monkey",
-       "time": "2026-12-03T20:35:48Z",
+       "title": "Number of billionaires surges past 3,000 as their wealth hits nearly $20 trillion",
+       "url": "https://nypost.com/2026/12/04/business/the-number-of-billionaires-surges-past-3000-as-their-wealth-hits-nearly-20-trillion/",
+       "source": "NY Post",
+       "time": "2026-12-04T09:34:06Z",
        "category": "หุ้นรายตัว",
-       "sent": 0,
+       "sent": 1,
        "topics": [],
        "symbols": [
         "SPCX"
        ]
       }
      ],
-     "news_score": 0
+     "news_score": 1
     },
     {
      "symbol": "TELO",
      "name": "Telomir (TELO)",
      "price": 0.29,
      "change": -0.0,
-     "pct": -0.2,
+     "pct": -0.34,
      "unit": "%",
      "date": "2026-12-03",
      "series": [
@@ -6234,9 +6218,9 @@
      "high52": 1.49,
      "low52": 0.29,
      "pos52": 0.0,
-     "ret1m": -67.87,
-     "ret3m": -74.79,
-     "ret1y": -78.5,
+     "ret1m": -67.91,
+     "ret3m": -74.83,
+     "ret1y": -78.53,
      "signals": [
       {
        "name": "แนวโน้มระยะกลาง",
@@ -6751,6 +6735,56 @@
      },
      "news": [
       {
+       "title": "Tesla leaves shareholders in the dark on potential SpaceX merger",
+       "url": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html",
+       "source": "Yahoo Finance",
+       "time": "2026-12-03T22:58:48Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [],
+       "symbols": [
+        "SPCX",
+        "TSLA"
+       ]
+      },
+      {
+       "title": "Elon Musk: Personal ‘C-3PO or R2-D2’ Optimus robots are coming in a year",
+       "url": "https://finance.yahoo.com/video/elon-musk-personal-c-3po-or-r2-d2-optimus-robots-are-coming-in-a-year-230221865.html",
+       "source": "Yahoo Finance Video",
+       "time": "2026-12-03T23:02:21Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [],
+       "symbols": [
+        "TSLA"
+       ]
+      },
+      {
+       "title": "Elon Musk: Tesla FSD will soon let you ‘fall asleep and wake up’ at your destination",
+       "url": "https://finance.yahoo.com/video/elon-musk-tesla-fsd-will-soon-let-you-fall-asleep-and-wake-up-at-your-destination-221334623.html",
+       "source": "Yahoo Finance Video",
+       "time": "2026-12-03T22:11:17Z",
+       "category": "หุ้นรายตัว",
+       "sent": -1,
+       "topics": [],
+       "symbols": [
+        "TSLA"
+       ]
+      },
+      {
+       "title": "Tesla Chair on SpaceX merger talks: ‘We have not yet reached agreement’",
+       "url": "https://finance.yahoo.com/video/tesla-chair-on-spacex-merger-talks-we-have-not-yet-reached-agreement-212350338.html",
+       "source": "Yahoo Finance Video",
+       "time": "2026-12-03T21:23:50Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [],
+       "symbols": [
+        "SPCX",
+        "TSLA"
+       ]
+      },
+      {
        "title": "Tesla and SpaceX could merge by Christmas: Report",
        "url": "https://finance.yahoo.com/technology/article/tesla-and-spacex-could-merge-by-christmas-report-163813606.html",
        "source": "Yahoo Finance",
@@ -6762,60 +6796,9 @@
         "SPCX",
         "TSLA"
        ]
-      },
-      {
-       "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-       "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
-       "source": "Yahoo Finance Video",
-       "time": "2026-12-03T16:33:17Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [
-        "AI"
-       ],
-       "symbols": [
-        "TSLA"
-       ]
-      },
-      {
-       "title": "Subaru, BMW top Consumer Reports' auto brands again; Tesla notches best-ever finish",
-       "url": "https://finance.yahoo.com/markets/stocks/article/subaru-bmw-top-consumer-reports-auto-brands-again-tesla-notches-best-ever-finish-150000734.html",
-       "source": "Yahoo Finance",
-       "time": "2026-12-03T15:00:00Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [],
-       "symbols": [
-        "TSLA"
-       ]
-      },
-      {
-       "title": "Tesla shareholder meeting: Will Elon Musk discuss SpaceX merger?",
-       "url": "https://finance.yahoo.com/video/tesla-shareholder-meeting-will-elon-musk-discuss-spacex-merger-144132288.html",
-       "source": "Yahoo Finance Video",
-       "time": "2026-12-03T14:41:32Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [],
-       "symbols": [
-        "SPCX",
-        "TSLA"
-       ]
-      },
-      {
-       "title": "Tesla's Truck Rivals Are Surging, Breaking Out While Semi Ramps Up",
-       "url": "https://www.investors.com/news/truck-stocks-surge-allison-breakout-strong-november-orders-tesla-semi/?src=A00220&yptr=yahoo",
-       "source": "Investor's Business Daily",
-       "time": "2026-12-03T21:08:53Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [],
-       "symbols": [
-        "TSLA"
-       ]
       }
      ],
-     "news_score": 0
+     "news_score": -1
     },
     {
      "symbol": "NFLX",
@@ -6969,7 +6952,7 @@
       "target": 83.6,
       "rr": 11.0
      },
-     "pe": 17.28,
+     "pe": 17.38,
      "fpe": 15.86,
      "mcap": 245476163584,
      "target": 84.55,
@@ -7155,6 +7138,18 @@
      },
      "news": [
       {
+       "title": "Netflix Is a Once-in-a-Decade Opportunity at This Price",
+       "url": "https://www.fool.com/investing/2026/12/03/netflix-is-a-once-in-a-decade-opportunity-at-this-price/",
+       "source": "Motley Fool",
+       "time": "2026-12-03T23:47:01Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [],
+       "symbols": [
+        "NFLX"
+       ]
+      },
+      {
        "title": "Market Sell-Off: 2 Consumer Tech Giants Trading Below 20 Times Forward Earnings",
        "url": "https://www.fool.com/investing/2026/12/03/market-sell-off-2-consumer-tech-giants-trading-below-20-times-forward-earnings/",
        "source": "Motley Fool",
@@ -7203,18 +7198,6 @@
        "symbols": [
         "NFLX"
        ]
-      },
-      {
-       "title": "Is Netflix Stock a Buy With Disney Closing In on Its Market Value?",
-       "url": "https://www.fool.com/investing/2026/12/02/is-netflix-stock-a-buy-with-disney-closing-in-on-its-market-value/",
-       "source": "Motley Fool",
-       "time": "2026-12-03T03:27:01Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [],
-       "symbols": [
-        "NFLX"
-       ]
       }
      ],
      "news_score": -1
@@ -7228,13 +7211,12 @@
     {
      "symbol": "BZ=F",
      "name": "น้ำมัน Brent",
-     "price": 90.12,
-     "change": -5.21,
-     "pct": -5.47,
+     "price": 90.73,
+     "change": -2.21,
+     "pct": -2.38,
      "unit": "%",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "series": [
-      90.74,
       89.03,
       90.12,
       83.77,
@@ -7323,17 +7305,18 @@
       95.66,
       94.79,
       95.33,
-      90.12
+      92.94,
+      90.73
      ],
-     "rsi": 37.9,
-     "sma50": 101.65,
-     "sma200": 95.59,
+     "rsi": 38.5,
+     "sma50": 101.39,
+     "sma200": 95.7,
      "high52": 118.35,
      "low52": 58.92,
-     "pos52": 52.0,
-     "ret1m": -13.01,
-     "ret3m": -5.65,
-     "ret1y": 43.8,
+     "pos52": 54.0,
+     "ret1m": -4.11,
+     "ret3m": -5.76,
+     "ret1y": 43.42,
      "signals": [
       {
        "name": "แนวโน้มระยะกลาง",
@@ -7352,61 +7335,60 @@
       },
       {
        "name": "RSI",
-       "text": "RSI 38 อยู่ในช่วงปกติ",
+       "text": "RSI 39 อยู่ในช่วงปกติ",
        "score": 0
       }
      ],
      "score": -1,
      "label": "เป็นกลาง",
      "zones": {
-      "status": "in",
+      "status": "near",
       "list": [
        {
-        "low": 87.03,
-        "high": 90.23,
+        "low": 87.06,
+        "high": 90.2,
         "labels": [
          "Fib 61.8%",
          "แนวรับเดิม"
         ],
         "strength": 2,
-        "dist_pct": -0.1
+        "dist_pct": 0.6
        },
        {
-        "low": 84.4,
-        "high": 86.56,
+        "low": 84.43,
+        "high": 86.53,
         "labels": [
          "แนวรับเดิม"
         ],
         "strength": 1,
-        "dist_pct": 3.9
+        "dist_pct": 4.6
        },
        {
-        "low": 77.05,
-        "high": 79.21,
+        "low": 77.08,
+        "high": 79.18,
         "labels": [
          "แนวรับเดิม"
         ],
         "strength": 1,
-        "dist_pct": 12.1
+        "dist_pct": 12.7
        }
       ],
-      "atr": 3.61,
+      "atr": 3.49,
       "bars": 252,
-      "break": 83.42,
+      "break": 83.57,
       "target": 118.0,
-      "rr": 4.2
+      "rr": 5.8
      }
     },
     {
      "symbol": "CL=F",
      "name": "น้ำมัน WTI",
-     "price": 84.25,
-     "change": -2.74,
-     "pct": -3.15,
+     "price": 82.57,
+     "change": -1.79,
+     "pct": -2.12,
      "unit": "%",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "series": [
-      84.46,
       83.59,
       84.67,
       80.34,
@@ -7495,17 +7477,18 @@
       82.4,
       86.41,
       86.99,
-      84.25
+      84.36,
+      82.57
      ],
-     "rsi": 43.4,
-     "sma50": 91.64,
-     "sma200": 89.09,
+     "rsi": 40.7,
+     "sma50": 91.4,
+     "sma200": 89.17,
      "high52": 112.95,
      "low52": 55.27,
-     "pos52": 50.0,
-     "ret1m": -12.32,
-     "ret3m": -7.72,
-     "ret1y": 42.92,
+     "pos52": 47.0,
+     "ret1m": -6.3,
+     "ret3m": -9.74,
+     "ret1y": 38.38,
      "signals": [
       {
        "name": "แนวโน้มระยะกลาง",
@@ -7524,57 +7507,56 @@
       },
       {
        "name": "RSI",
-       "text": "RSI 43 อยู่ในช่วงปกติ",
+       "text": "RSI 41 อยู่ในช่วงปกติ",
        "score": 0
       }
      ],
      "score": -1,
      "label": "เป็นกลาง",
      "zones": {
-      "status": "in",
+      "status": "near",
       "list": [
        {
-        "low": 82.64,
-        "high": 84.87,
-        "labels": [
-         "Fib 61.8%",
-         "แนวรับเดิม"
-        ],
-        "strength": 2,
-        "dist_pct": -0.7
-       },
-       {
-        "low": 78.08,
-        "high": 80.61,
+        "low": 78.07,
+        "high": 80.62,
         "labels": [
          "แนวรับเดิม"
         ],
         "strength": 1,
-        "dist_pct": 4.3
+        "dist_pct": 2.4
        },
        {
-        "low": 73.25,
-        "high": 75.23,
+        "low": 73.24,
+        "high": 75.24,
         "labels": [
          "แนวรับเดิม"
         ],
         "strength": 1,
-        "dist_pct": 10.7
+        "dist_pct": 8.9
+       },
+       {
+        "low": 66.04,
+        "high": 68.04,
+        "labels": [
+         "แนวรับเดิม"
+        ],
+        "strength": 1,
+        "dist_pct": 17.6
        }
       ],
-      "atr": 3.31,
+      "atr": 3.33,
       "bars": 252,
-      "break": 79.33,
+      "break": 74.74,
       "target": 110.48,
-      "rr": 5.3
+      "rr": 6.8
      }
     },
     {
      "symbol": "^TNX",
      "name": "พันธบัตรสหรัฐ 10 ปี (%)",
      "price": 5.08,
-     "change": -0.0,
-     "pct": -0.0,
+     "change": 0.0,
+     "pct": 0.0,
      "unit": "pt",
      "date": "2026-12-03",
      "series": [
@@ -7746,13 +7728,12 @@
     {
      "symbol": "^VIX",
      "name": "VIX ดัชนีความกลัว",
-     "price": 18.4,
-     "change": 0.02,
-     "pct": 0.11,
+     "price": 20.48,
+     "change": 2.02,
+     "pct": 10.94,
      "unit": "pt",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "series": [
-      15.99,
       15.86,
       16.5,
       15.81,
@@ -7841,27 +7822,28 @@
       21.96,
       19.26,
       18.38,
-      18.4
+      18.46,
+      20.48
      ],
-     "rsi": 43.8,
-     "sma50": 19.79,
-     "sma200": 18.82,
+     "rsi": 47.4,
+     "sma50": 19.9,
+     "sma200": 18.83,
      "high52": 35.89,
      "low52": 13.47,
-     "pos52": 22.0,
-     "ret1m": 10.78,
-     "ret3m": 20.26,
-     "ret1y": 14.43,
+     "pos52": 31.0,
+     "ret1m": -27.32,
+     "ret3m": 30.28,
+     "ret1y": 29.78,
      "signals": [
       {
        "name": "แนวโน้มระยะกลาง",
-       "text": "ราคาอยู่ต่ำกว่าเส้นเฉลี่ย 50 วัน",
-       "score": -1
+       "text": "ราคาอยู่เหนือเส้นเฉลี่ย 50 วัน",
+       "score": 1
       },
       {
        "name": "แนวโน้มระยะยาว",
-       "text": "ราคาอยู่ต่ำกว่าเส้นเฉลี่ย 200 วัน",
-       "score": -1
+       "text": "ราคาอยู่เหนือเส้นเฉลี่ย 200 วัน",
+       "score": 1
       },
       {
        "name": "โมเมนตัม (MACD)",
@@ -7870,30 +7852,32 @@
       },
       {
        "name": "RSI",
-       "text": "RSI 44 อยู่ในช่วงปกติ",
+       "text": "RSI 47 อยู่ในช่วงปกติ",
        "score": 0
       }
      ],
-     "score": -3,
-     "label": "ขาลง",
+     "score": 1,
+     "label": "เป็นกลาง",
      "zones": {
-      "status": "near",
+      "status": "in",
       "list": [
        {
-        "low": 11.96,
-        "high": 18.05,
+        "low": 13.6,
+        "high": 21.69,
         "labels": [
+         "SMA200",
+         "SMA50",
          "แนวรับเดิม"
         ],
-        "strength": 1,
-        "dist_pct": 1.9
+        "strength": 3,
+        "dist_pct": -5.9
        }
       ],
-      "atr": 6.12,
+      "atr": 5.97,
       "bars": 255,
-      "break": 5.84,
+      "break": 7.63,
       "target": 40.03,
-      "rr": 2.7
+      "rr": 1.5
      }
     }
    ]
@@ -7905,13 +7889,12 @@
     {
      "symbol": "GC=F",
      "name": "ทองคำ (ฟิวเจอร์ส USD/ออนซ์)",
-     "price": 3766.6,
-     "change": 87.1,
-     "pct": 2.37,
+     "price": 3666.6,
+     "change": -104.3,
+     "pct": -2.77,
      "unit": "%",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "series": [
-      4036.3,
       4100.1,
       4107.0,
       4090.5,
@@ -8000,17 +7983,18 @@
       3665.8,
       3627.7,
       3679.5,
-      3766.6
+      3770.9,
+      3666.6
      ],
-     "rsi": 46.7,
-     "sma50": 3993.92,
-     "sma200": 4389.83,
+     "rsi": 41.7,
+     "sma50": 3981.38,
+     "sma200": 4383.2,
      "high52": 5318.4,
      "low52": 3515.4,
-     "pos52": 14.0,
-     "ret1m": -4.41,
-     "ret3m": -17.03,
-     "ret1y": -11.01,
+     "pos52": 8.0,
+     "ret1m": -9.98,
+     "ret3m": -18.09,
+     "ret1y": -13.58,
      "signals": [
       {
        "name": "แนวโน้มระยะกลาง",
@@ -8029,7 +8013,7 @@
       },
       {
        "name": "RSI",
-       "text": "RSI 47 อยู่ในช่วงปกติ",
+       "text": "RSI 42 อยู่ในช่วงปกติ",
        "score": 0
       }
      ],
@@ -8039,20 +8023,20 @@
       "status": "far",
       "list": [
        {
-        "low": 3388.73,
-        "high": 3461.66,
+        "low": 3387.26,
+        "high": 3463.14,
         "labels": [
          "แนวรับเดิม"
         ],
         "strength": 1,
-        "dist_pct": 8.1
+        "dist_pct": 5.5
        }
       ],
-      "atr": 121.55,
+      "atr": 126.48,
       "bars": 252,
-      "break": 3267.18,
+      "break": 3260.78,
       "target": 4755.0,
-      "rr": 8.4
+      "rr": 8.1
      }
     },
     {
@@ -8553,36 +8537,71 @@
      },
      "news": [
       {
-       "title": "Intel (INTC) Stock May Trade At A Discount After Foundry Backup Talks",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-may-trade-201405793.html",
+       "title": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
+       "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html",
+       "source": "Investing.com",
+       "time": "2026-12-04T10:42:10Z",
+       "category": "หุ้นรายตัว",
+       "sent": -1,
+       "topics": [
+        "AI",
+        "ชิป",
+        "ผลประกอบการ"
+       ],
+       "symbols": [
+        "INTC"
+       ]
+      },
+      {
+       "title": "Wall St futures retreat as OpenAI report rekindles AI concerns",
+       "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html",
+       "source": "Reuters",
+       "time": "2026-12-04T10:37:40Z",
+       "category": "หุ้นรายตัว",
+       "sent": -1,
+       "topics": [
+        "AI"
+       ],
+       "symbols": [
+        "INTC"
+       ]
+      },
+      {
+       "title": "3 AI Stocks With Revenue Growth Over 14%",
+       "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-051840083.html",
        "source": "Simply Wall St.",
-       "time": "2026-12-03T20:14:05Z",
+       "time": "2026-12-04T05:18:40Z",
        "category": "หุ้นรายตัว",
        "sent": 0,
-       "topics": [],
+       "topics": [
+        "AI",
+        "ผลประกอบการ"
+       ],
        "symbols": [
         "INTC"
        ]
       },
       {
-       "title": "George Soros and 4 Other Big Funds Sold Digital Realty Trust Last Quarter, While 6 Bought. Who’s Right?",
-       "url": "https://www.tikr.com/blog/george-soros-and-4-other-big-funds-sold-digital-realty-trust-last-quarter-while-6-bought-whos-right?ref=yahoofinance&tlnk=yf-261203-7j34p77c",
-       "source": "TIKR",
-       "time": "2026-12-03T18:45:33Z",
+       "title": "3 Top Automation Stocks With Up To 82% Earnings Growth",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/3-top-automation-stocks-82-231608832.html",
+       "source": "Simply Wall St.",
+       "time": "2026-12-03T23:16:08Z",
        "category": "หุ้นรายตัว",
        "sent": 0,
-       "topics": [],
+       "topics": [
+        "ผลประกอบการ"
+       ],
        "symbols": [
         "INTC"
        ]
       },
       {
-       "title": "Nvidia stock trims losses as Jensen Huang appears before Congress, rest of chip sector rallies",
-       "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-ahead-of-jensen-huangs-testimony-before-congress-143542251.html",
-       "source": "Yahoo Finance",
-       "time": "2026-12-03T13:00:03Z",
+       "title": "Nvidia admits its chips reach China: What that costs shareholders",
+       "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
+       "source": "Yahoo Finance Video",
+       "time": "2026-12-03T22:13:02Z",
        "category": "หุ้นรายตัว",
-       "sent": 1,
+       "sent": 0,
        "topics": [
         "ชิป"
        ],
@@ -8590,146 +8609,119 @@
         "INTC",
         "NVDA"
        ]
-      },
-      {
-       "title": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing",
-       "url": "https://247wallst.com/investing/2026/12/03/amd-rises-6-intel-advances-4-as-chip-traders-pick-winners-nvidia-dips-as-jensen-huang-faces-senate-hearing/",
-       "source": "24/7 Wall St.",
-       "time": "2026-12-03T16:05:59Z",
-       "category": "หุ้นรายตัว",
-       "sent": 1,
-       "topics": [
-        "ชิป"
-       ],
-       "symbols": [
-        "AMD",
-        "INTC"
-       ]
-      },
-      {
-       "title": "Own Intel? Its Shortage Isn't Reaching The Cash Yet",
-       "url": "https://www.trefis.com/stock/intc/articles/630832/own-intel-its-shortage-isn-t-reaching-the-cash-yet/2026-12-03",
-       "source": "Trefis",
-       "time": "2026-12-03T15:36:11Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [],
-       "symbols": [
-        "INTC"
-       ]
       }
      ],
-     "news_score": 2
+     "news_score": -2
     },
     {
      "symbol": "QCOM",
      "name": "Qualcomm",
      "price": 169.03,
-     "change": 2.43,
-     "pct": 1.46,
+     "change": 3.35,
+     "pct": 2.02,
      "unit": "%",
      "date": "2026-12-03",
      "series": [
-      154.84,
-      150.78,
-      146.81,
-      150.75,
-      161.79,
-      156.68,
-      159.52,
-      166.95,
+      153.98,
+      149.95,
+      146.0,
+      149.92,
+      160.9,
+      155.81,
+      158.64,
+      166.03,
+      160.4,
+      160.91,
       161.29,
-      161.8,
-      162.19,
-      163.9,
-      164.89,
-      161.3,
-      159.32,
-      161.03,
-      159.87,
-      159.88,
-      157.67,
-      159.69,
-      162.83,
-      163.89,
-      163.3,
-      169.56,
-      165.71,
-      169.04,
-      168.57,
-      168.74,
-      174.09,
-      176.4,
-      176.88,
-      181.97,
-      180.15,
-      187.8,
-      184.84,
-      188.71,
-      177.72,
-      194.23,
-      198.27,
-      197.24,
-      194.26,
-      201.97,
-      187.48,
-      184.1,
-      184.04,
-      182.09,
-      184.87,
-      180.79,
-      181.03,
-      177.12,
-      176.01,
-      175.5,
-      174.43,
-      176.86,
-      172.62,
-      178.4,
-      172.11,
-      173.53,
-      175.71,
-      177.96,
-      172.83,
-      175.91,
-      179.6,
-      184.17,
-      182.97,
-      185.41,
+      162.99,
+      163.98,
+      160.41,
+      158.44,
+      160.14,
+      158.99,
+      159.0,
+      156.8,
+      158.81,
+      161.93,
+      162.98,
+      162.4,
+      168.62,
       164.79,
-      162.08,
-      164.43,
-      173.19,
-      156.75,
-      165.41,
-      171.47,
-      173.53,
-      176.57,
-      177.14,
-      172.47,
-      168.52,
-      166.67,
-      159.81,
-      162.01,
-      149.94,
-      165.38,
-      164.96,
-      168.66,
-      179.27,
-      170.73,
-      170.67,
-      166.6,
+      168.11,
+      167.64,
+      167.81,
+      173.13,
+      175.43,
+      175.9,
+      180.97,
+      179.16,
+      186.76,
+      183.82,
+      187.67,
+      176.74,
+      193.16,
+      197.18,
+      196.15,
+      193.19,
+      200.85,
+      186.44,
+      183.08,
+      183.02,
+      181.08,
+      183.85,
+      179.79,
+      180.03,
+      176.14,
+      175.04,
+      174.53,
+      173.47,
+      175.88,
+      171.67,
+      177.41,
+      171.16,
+      172.57,
+      174.74,
+      176.98,
+      171.88,
+      174.94,
+      178.61,
+      183.15,
+      181.96,
+      184.39,
+      163.88,
+      161.18,
+      163.52,
+      172.23,
+      155.88,
+      164.5,
+      170.52,
+      172.57,
+      175.59,
+      176.16,
+      171.52,
+      167.59,
+      165.75,
+      158.93,
+      161.12,
+      149.11,
+      164.47,
+      164.05,
+      167.73,
+      178.28,
+      169.79,
+      169.73,
+      165.68,
       169.03
      ],
-     "rsi": 49.5,
-     "sma50": 174.24,
-     "sma200": 170.83,
-     "high52": 248.74,
-     "low52": 122.94,
+     "rsi": 50.1,
+     "sma50": 173.29,
+     "sma200": 169.89,
+     "high52": 247.37,
+     "low52": 122.27,
      "pos52": 37.0,
-     "ret1m": 2.8,
-     "ret3m": 0.27,
-     "ret1y": -1.54,
+     "ret1m": 3.37,
+     "ret3m": 0.83,
+     "ret1y": -0.99,
      "signals": [
       {
        "name": "แนวโน้มระยะกลาง",
@@ -8748,7 +8740,7 @@
       },
       {
        "name": "RSI",
-       "text": "RSI 49 อยู่ในช่วงปกติ",
+       "text": "RSI 50 อยู่ในช่วงปกติ",
        "score": 0
       }
      ],
@@ -8758,41 +8750,41 @@
       "status": "in",
       "list": [
        {
-        "low": 161.08,
-        "high": 171.64,
+        "low": 160.19,
+        "high": 170.69,
         "labels": [
          "SMA20",
          "แนวรับเดิม"
         ],
         "strength": 2,
-        "dist_pct": -1.5
+        "dist_pct": -1.0
        },
        {
-        "low": 152.59,
-        "high": 158.18,
+        "low": 151.74,
+        "high": 157.31,
         "labels": [
          "แนวรับเดิม"
         ],
         "strength": 1,
-        "dist_pct": 6.4
+        "dist_pct": 6.9
        },
        {
-        "low": 145.45,
-        "high": 151.93,
+        "low": 144.65,
+        "high": 151.09,
         "labels": [
          "แนวรับเดิม"
         ],
         "strength": 1,
-        "dist_pct": 10.1
+        "dist_pct": 10.6
        }
       ],
-      "atr": 9.33,
+      "atr": 9.28,
       "bars": 251,
-      "break": 151.75,
-      "target": 232.18,
-      "rr": 3.7
+      "break": 150.91,
+      "target": 230.89,
+      "rr": 3.4
      },
-     "pe": 13.64,
+     "pe": 13.11,
      "fpe": 13.88,
      "mcap": 180862091264,
      "target": 185.25,
@@ -9196,13 +9188,13 @@
         "dist_pct": 13.6
        }
       ],
-      "atr": 25.74,
+      "atr": 25.75,
       "bars": 251,
-      "break": 283.01,
+      "break": 283.0,
       "target": 737.77,
       "rr": 12.6
      },
-     "pe": 27.26,
+     "pe": 26.25,
      "fpe": 13.89,
      "mcap": 273061003264,
      "target": 553.6,
@@ -9388,6 +9380,21 @@
      },
      "news": [
       {
+       "title": "Micron Has Slid Since Its June High: Why Goldman Sachs Finally Sees 45% Upside",
+       "url": "https://www.tikr.com/blog/micron-has-slid-since-its-june-high-why-goldman-sachs-finally-sees-45-upside?ref=yahoofinance&tlnk=yf-261204-82495mjx",
+       "source": "TIKR",
+       "time": "2026-12-04T10:05:26Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [
+        "ชิป"
+       ],
+       "symbols": [
+        "AMAT",
+        "MU"
+       ]
+      },
+      {
        "title": "Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials",
        "url": "https://247wallst.com/investing/2026/12/03/chip-equipment-stocks-just-got-a-big-2027-forecast-from-applied-materials/",
        "source": "24/7 Wall St.",
@@ -9438,20 +9445,6 @@
        "category": "หุ้นรายตัว",
        "sent": 0,
        "topics": [],
-       "symbols": [
-        "AMAT"
-       ]
-      },
-      {
-       "title": "Follow the Smart Money: Billionaire Investor Ray Dalio Piled Into These 5 AI Stocks Last Quarter",
-       "url": "https://www.fool.com/investing/2026/12/03/follow-the-smart-money-billionaire-investor-ray-dalio-was-recently-piling-into-these-5-ai-stocks/",
-       "source": "Motley Fool",
-       "time": "2026-12-03T14:42:01Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [
-        "AI"
-       ],
        "symbols": [
         "AMAT"
        ]
@@ -9815,6 +9808,20 @@
      },
      "news": [
       {
+       "title": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
+       "url": "https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html",
+       "source": "TipRanks",
+       "time": "2026-12-03T21:36:33Z",
+       "category": "หุ้นรายตัว",
+       "sent": -1,
+       "topics": [
+        "ชิป"
+       ],
+       "symbols": [
+        "LRCX"
+       ]
+      },
+      {
        "title": "Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials",
        "url": "https://247wallst.com/investing/2026/12/03/chip-equipment-stocks-just-got-a-big-2027-forecast-from-applied-materials/",
        "source": "24/7 Wall St.",
@@ -9869,24 +9876,9 @@
         "LRCX",
         "MU"
        ]
-      },
-      {
-       "title": "Buy, Sell Or Hold Nvidia Stock At $152?",
-       "url": "https://www.trefis.com/stock/nvda/articles/629552/buy-sell-or-hold-nvidia-stock-at-152/2026-12-03",
-       "source": "Trefis",
-       "time": "2026-12-03T12:29:17Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [
-        "ชิป"
-       ],
-       "symbols": [
-        "LRCX",
-        "NVDA"
-       ]
       }
      ],
-     "news_score": 1
+     "news_score": 0
     },
     {
      "symbol": "KLAC",
@@ -10236,6 +10228,20 @@
      },
      "news": [
       {
+       "title": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
+       "url": "https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html",
+       "source": "TipRanks",
+       "time": "2026-12-03T21:36:33Z",
+       "category": "หุ้นรายตัว",
+       "sent": -1,
+       "topics": [
+        "ชิป"
+       ],
+       "symbols": [
+        "KLAC"
+       ]
+      },
+      {
        "title": "Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials",
        "url": "https://247wallst.com/investing/2026/12/03/chip-equipment-stocks-just-got-a-big-2027-forecast-from-applied-materials/",
        "source": "24/7 Wall St.",
@@ -10288,21 +10294,9 @@
        "symbols": [
         "KLAC"
        ]
-      },
-      {
-       "title": "Are Wall Street Analysts Predicting KLA Stock Will Climb or Sink?",
-       "url": "https://www.barchart.com/story/news/9079861/are-wall-street-analysts-predicting-kla-stock-will-climb-or-sink",
-       "source": "Barchart",
-       "time": "2026-12-01T15:10:33Z",
-       "category": "หุ้นรายตัว",
-       "sent": 1,
-       "topics": [],
-       "symbols": [
-        "KLAC"
-       ]
       }
      ],
-     "news_score": 4
+     "news_score": 2
     },
     {
      "symbol": "SMCI",
@@ -10661,6 +10655,49 @@
      },
      "news": [
       {
+       "title": "“The Entire AI Bubble Rests on Nvidia” Selling $670 Billion of GPUs Next Year, Warns Ed Zitron",
+       "url": "https://www.tikr.com/blog/the-entire-ai-bubble-rests-on-nvidia-selling-670-billion-of-gpus-next-year-warns-ed-zitron?ref=yahoofinance&tlnk=yf-261204-h2xv2mhh",
+       "source": "TIKR",
+       "time": "2026-12-04T04:27:32Z",
+       "category": "หุ้นรายตัว",
+       "sent": -1,
+       "topics": [
+        "AI",
+        "ชิป"
+       ],
+       "symbols": [
+        "NVDA",
+        "SMCI"
+       ]
+      },
+      {
+       "title": "5 Best Growth Stocks to Buy Under $25",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-growth-stocks-buy-033904540.html",
+       "source": "Insider Monkey",
+       "time": "2026-12-04T03:39:04Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [],
+       "symbols": [
+        "SMCI"
+       ]
+      },
+      {
+       "title": "Jensen Huang’s Senate Hearing Shows Nvidia’s Woes Are Far From Over",
+       "url": "https://www.barrons.com/articles/jensen-huang-senate-hearing-nvidia-stock-49cfae9a?siteid=yhoof2&yptr=yahoo",
+       "source": "Barrons.com",
+       "time": "2026-12-03T21:49:00Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [
+        "ชิป"
+       ],
+       "symbols": [
+        "NVDA",
+        "SMCI"
+       ]
+      },
+      {
        "title": "Supermicro Shares Dip After Scott Letter",
        "url": "https://www.barrons.com/livecoverage/nvidia-jensen-huang-senate-testimony-watch/card/supermicro-shares-dip-after-scott-letter-ms4uJJyvhwdkJEkaisiY?siteid=yhoof2&yptr=yahoo",
        "source": "Barrons.com",
@@ -10686,60 +10723,20 @@
         "CRM",
         "SMCI"
        ]
-      },
-      {
-       "title": "Scott Demands Nvidia Retain Partner Communications Records",
-       "url": "https://www.barrons.com/livecoverage/nvidia-jensen-huang-senate-testimony-watch/card/scott-demands-nvidia-retain-records-of-communications-with-companies-including-supermicro-WPd19k4KR9b5jiVYSEIs?siteid=yhoof2&yptr=yahoo",
-       "source": "Barrons.com",
-       "time": "2026-12-03T15:34:26Z",
-       "category": "หุ้นรายตัว",
-       "sent": 1,
-       "topics": [
-        "ชิป"
-       ],
-       "symbols": [
-        "NVDA",
-        "SMCI"
-       ]
-      },
-      {
-       "title": "Super Micro (SMCI) Down 13.6% Since Last Earnings Report: Can It Rebound?",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-smci-down-13-153020607.html",
-       "source": "Zacks",
-       "time": "2026-12-03T15:30:20Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [
-        "ผลประกอบการ"
-       ],
-       "symbols": [
-        "SMCI"
-       ]
-      },
-      {
-       "title": "How Deep Could Super Micro Stock's Next Fall Go?",
-       "url": "https://www.trefis.com/stock/smci/articles/630937/how-deep-could-super-micro-stock-s-next-fall-go/2026-12-03",
-       "source": "Trefis",
-       "time": "2026-12-03T13:22:30Z",
-       "category": "หุ้นรายตัว",
-       "sent": -1,
-       "topics": [],
-       "symbols": [
-        "SMCI"
-       ]
       }
      ],
-     "news_score": 1
+     "news_score": 0
     },
     {
      "symbol": "SNDK",
      "name": "SanDisk",
-     "price": 101.12,
-     "change": 6.73,
-     "pct": 7.12,
+     "price": 94.39,
+     "change": -2.63,
+     "pct": -2.71,
      "unit": "%",
-     "date": "2026-12-03",
+     "date": "2026-11-19",
      "series": [
+      176.38,
       169.35,
       173.87,
       198.68,
@@ -10828,18 +10825,17 @@
       101.14,
       99.65,
       97.03,
-      94.39,
-      101.12
+      94.39
      ],
-     "rsi": 34.0,
-     "sma50": 168.63,
-     "sma200": 160.83,
+     "rsi": 29.4,
+     "sma50": 170.69,
+     "sma200": 160.69,
      "high52": 291.88,
      "low52": 25.23,
-     "pos52": 28.0,
-     "ret1m": -35.84,
-     "ret3m": -45.82,
-     "ret1y": 279.24,
+     "pos52": 26.0,
+     "ret1m": -45.21,
+     "ret3m": -52.69,
+     "ret1y": 254.02,
      "signals": [
       {
        "name": "แนวโน้มระยะกลาง",
@@ -10858,30 +10854,17 @@
       },
       {
        "name": "RSI",
-       "text": "RSI 34 อยู่ในช่วงปกติ",
-       "score": 0
+       "text": "RSI 29 ต่ำ ขายมากเกินไป อาจเด้งกลับ",
+       "score": 1
       }
      ],
-     "score": -3,
+     "score": -2,
      "label": "ขาลง",
      "zones": {
-      "status": "in",
-      "list": [
-       {
-        "low": 96.68,
-        "high": 104.32,
-        "labels": [
-         "แนวรับเดิม"
-        ],
-        "strength": 1,
-        "dist_pct": -3.2
-       }
-      ],
-      "atr": 12.73,
-      "bars": 243,
-      "break": 83.95,
-      "target": 294.3,
-      "rr": 11.3
+      "status": "none",
+      "list": [],
+      "atr": 12.9,
+      "bars": 242
      },
      "pe": 6.45,
      "fpe": 2.85,
@@ -11062,49 +11045,39 @@
      },
      "news": [
       {
-       "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
-       "url": "https://247wallst.com/investing/2026/12/03/jim-cramer-picks-micron-over-sk-hynix-as-both-rise-5-sandisk-surges-11/",
-       "source": "24/7 Wall St.",
-       "time": "2026-12-03T20:11:29Z",
-       "category": "หุ้นรายตัว",
-       "sent": 1,
-       "topics": [
-        "ชิป"
-       ],
-       "symbols": [
-        "MU",
-        "SNDK"
-       ]
-      },
-      {
-       "title": "Billionaire Ray Dalio’s Bridgewater Grew Its SanDisk Stake From 317 Shares to 66,756",
-       "url": "https://247wallst.com/investing/2026/12/03/billionaire-ray-dalios-bridgewater-grew-its-sandisk-stake-from-317-shares-to-66756/",
-       "source": "24/7 Wall St.",
-       "time": "2026-12-03T19:33:25Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [],
-       "symbols": [
-        "SNDK"
-       ]
-      },
-      {
-       "title": "A Few Tech Stocks Are Winning in the Encryption Warning Aftermath",
-       "url": "https://www.barrons.com/livecoverage/stock-market-news-today-120326/card/a-few-tech-stocks-are-winning-in-the-encryption-warning-aftermath-AbzpIqX4kAOCX1Jn8rNV?siteid=yhoof2&yptr=yahoo",
-       "source": "Barrons.com",
-       "time": "2026-12-03T18:12:50Z",
+       "title": "Wall St futures retreat as OpenAI report rekindles AI concerns",
+       "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html",
+       "source": "Reuters",
+       "time": "2026-12-04T10:37:40Z",
        "category": "หุ้นรายตัว",
        "sent": -1,
-       "topics": [],
+       "topics": [
+        "AI"
+       ],
        "symbols": [
         "SNDK"
        ]
       },
       {
-       "title": "SanDisk’s 2027 Setup: Why a $15.5B Buyback Could Send This $90 Stock Past $200",
-       "url": "https://247wallst.com/investing/2026/12/03/sandisks-2027-setup-why-a-15-5b-buyback-could-send-this-90-stock-past-200/",
-       "source": "24/7 Wall St.",
-       "time": "2026-12-03T17:45:19Z",
+       "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
+       "url": "https://www.investors.com/news/technology/openai-revenue-stalling-wsj-report-revives-ai-fears/?src=A00220&yptr=yahoo",
+       "source": "Investor's Business Daily",
+       "time": "2026-12-04T10:29:51Z",
+       "category": "หุ้นรายตัว",
+       "sent": -1,
+       "topics": [
+        "AI",
+        "ผลประกอบการ"
+       ],
+       "symbols": [
+        "SNDK"
+       ]
+      },
+      {
+       "title": "NIO’s CEO Says Its Cars Sell for “15% Higher” Than Mercedes in China. The Stock Fell Anyway",
+       "url": "https://www.tikr.com/blog/nios-ceo-says-its-cars-sell-for-15-higher-than-mercedes-in-china-the-stock-fell-anyway?ref=yahoofinance&tlnk=yf-261204-xp964cm2",
+       "source": "TIKR",
+       "time": "2026-12-04T04:26:08Z",
        "category": "หุ้นรายตัว",
        "sent": 0,
        "topics": [],
@@ -11113,22 +11086,31 @@
        ]
       },
       {
-       "title": "Nvidia stock trims losses as Jensen Huang appears before Congress, rest of chip sector rallies",
-       "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-ahead-of-jensen-huangs-testimony-before-congress-143542251.html",
-       "source": "Yahoo Finance",
-       "time": "2026-12-03T13:00:03Z",
+       "title": "5 Undervalued Stocks With Massive Upside Potential Right Now",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/5-undervalued-stocks-massive-upside-230031036.html",
+       "source": "Insider Monkey",
+       "time": "2026-12-03T23:00:31Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [],
+       "symbols": [
+        "SNDK"
+       ]
+      },
+      {
+       "title": "Seagate Soars 23% in a Week on Morgan Stanley’s Buy List. It’s Still Nearly Half Off Its High",
+       "url": "https://www.tikr.com/blog/seagate-soars-23-in-a-week-on-morgan-stanleys-buy-list-its-still-nearly-half-off-its-high?ref=yahoofinance&tlnk=yf-261203-p6g6frwp",
+       "source": "TIKR",
+       "time": "2026-12-03T22:36:40Z",
        "category": "หุ้นรายตัว",
        "sent": 1,
-       "topics": [
-        "ชิป"
-       ],
+       "topics": [],
        "symbols": [
-        "NVDA",
         "SNDK"
        ]
       }
      ],
-     "news_score": 1
+     "news_score": -1
     },
     {
      "symbol": "CRWV",
@@ -11276,18 +11258,18 @@
         "dist_pct": 7.6
        }
       ],
-      "atr": 6.02,
+      "atr": 6.03,
       "bars": 251,
-      "break": 40.86,
+      "break": 40.85,
       "target": 122.0,
       "rr": 9.4
      },
      "fpe": -30.32,
      "mcap": 30375585792,
-     "target": 112.67,
+     "target": 111.22,
      "targetLow": 39.0,
      "targetHigh": 268.0,
-     "nAnalysts": 39,
+     "nAnalysts": 40,
      "rec": "buy",
      "fund": {
       "currency": "USD",
@@ -11353,7 +11335,7 @@
        {
         "group": "analyst",
         "name": "ส่วนต่างถึงราคาเป้าหมายเฉลี่ย",
-        "value": "+106.3%",
+        "value": "+103.6%",
         "text": "เป้าหมายสูงกว่าราคาพอสมควร",
         "score": 1
        },
@@ -11461,27 +11443,28 @@
        ]
       },
       {
-       "title": "CoreWeave Soars 7% as $4.3 Billion Meta-Backed Chip Loan Draws Over $8 Billion in Orders",
-       "url": "https://www.tikr.com/blog/coreweave-soars-7-as-4-3-billion-meta-backed-chip-loan-draws-over-8-billion-in-orders?ref=yahoofinance&tlnk=yf-261203-xwqvm724",
-       "source": "TIKR",
-       "time": "2026-12-03T18:05:11Z",
+       "title": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
+       "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html",
+       "source": "Investing.com",
+       "time": "2026-12-04T10:42:10Z",
        "category": "หุ้นรายตัว",
-       "sent": 1,
+       "sent": -1,
        "topics": [
-        "ชิป"
+        "AI",
+        "ชิป",
+        "ผลประกอบการ"
        ],
        "symbols": [
-        "CRWV",
-        "META"
+        "CRWV"
        ]
       },
       {
-       "title": "Can IREN's Vertical Integration Aid AI Cloud Growth and Margin Gains?",
-       "url": "https://finance.yahoo.com/technology/ai/articles/irens-vertical-integration-aid-ai-171300061.html",
-       "source": "Zacks",
-       "time": "2026-12-03T17:13:00Z",
+       "title": "Wall St futures retreat as OpenAI report rekindles AI concerns",
+       "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html",
+       "source": "Reuters",
+       "time": "2026-12-04T10:37:40Z",
        "category": "หุ้นรายตัว",
-       "sent": 1,
+       "sent": -1,
        "topics": [
         "AI"
        ],
@@ -11490,35 +11473,37 @@
        ]
       },
       {
-       "title": "Nebius Surges 10%, CoreWeave Gains 6% After Dylan Patel Says They’ve ‘Struck Gold’; IREN Rises 3%",
-       "url": "https://247wallst.com/investing/2026/12/03/nebius-surges-10-coreweave-gains-6-after-dylan-patel-says-theyve-struck-gold-iren-rises-3/",
-       "source": "24/7 Wall St.",
-       "time": "2026-12-03T16:57:06Z",
+       "title": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks",
+       "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-could-lift-091342724.html",
+       "source": "Simply Wall St.",
+       "time": "2026-12-04T09:13:42Z",
        "category": "หุ้นรายตัว",
-       "sent": 1,
+       "sent": 0,
        "topics": [
-        "ทองคำ"
+        "AI",
+        "ชิป"
        ],
        "symbols": [
         "CRWV",
-        "NBIS"
+        "NVDA"
        ]
       },
       {
-       "title": "Nebius Soars 10% on Snowflake Expansion: Enterprise Pipeline Is “Turning Into Live Customers”",
-       "url": "https://www.tikr.com/blog/nebius-soars-10-on-snowflake-expansion-enterprise-pipeline-is-turning-into-live-customers?ref=yahoofinance&tlnk=yf-261203-mq53xv6c",
-       "source": "TIKR",
-       "time": "2026-12-03T15:58:24Z",
+       "title": "Neocloud Stocks Emerge From Bloodbath In December — Have AI Cloud Fears Eased?",
+       "url": "https://stocktwits.com/news-articles/markets/equity/neocloud-stocks-emerge-from-bloodbath-in-december-have-ai-cloud-fears-eased/cN54ponR9rl",
+       "source": "Stocktwits",
+       "time": "2026-12-04T08:48:59Z",
        "category": "หุ้นรายตัว",
-       "sent": 1,
-       "topics": [],
+       "sent": -1,
+       "topics": [
+        "AI"
+       ],
        "symbols": [
-        "CRWV",
-        "NBIS"
+        "CRWV"
        ]
       }
      ],
-     "news_score": 4
+     "news_score": -3
     },
     {
      "symbol": "NBIS",
@@ -11844,6 +11829,59 @@
      },
      "news": [
       {
+       "title": "Wall St futures retreat as OpenAI report rekindles AI concerns",
+       "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html",
+       "source": "Reuters",
+       "time": "2026-12-04T10:37:40Z",
+       "category": "หุ้นรายตัว",
+       "sent": -1,
+       "topics": [
+        "AI"
+       ],
+       "symbols": [
+        "NBIS"
+       ]
+      },
+      {
+       "title": "Nebius Soars 35% in a Week on Snowflake Expansion and Nasdaq-100 Hopes: SemiAnalysis’ Dylan Patel Says It “Struck Gold”",
+       "url": "https://www.tikr.com/blog/nebius-soars-35-in-a-week-on-snowflake-expansion-and-nasdaq-100-hopes-semianalysis-dylan-patel-says-it-struck-gold?ref=yahoofinance&tlnk=yf-261203-8h7qgr24",
+       "source": "TIKR",
+       "time": "2026-12-03T22:54:44Z",
+       "category": "หุ้นรายตัว",
+       "sent": 1,
+       "topics": [
+        "ทองคำ"
+       ],
+       "symbols": [
+        "NBIS"
+       ]
+      },
+      {
+       "title": "CoreWeave vs. Nebius: Analyst Sees 207% Upside in One Neocloud as Funding Outlook Strengthens",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-vs-nebius-analyst-sees-220500837.html",
+       "source": "TipRanks",
+       "time": "2026-12-03T22:05:00Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [],
+       "symbols": [
+        "CRWV",
+        "NBIS"
+       ]
+      },
+      {
+       "title": "Nebius Group (NBIS) Just Gave Investors Something To Think About",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-group-nbis-just-gave-211056835.html",
+       "source": "Simply Wall St.",
+       "time": "2026-12-03T21:10:56Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [],
+       "symbols": [
+        "NBIS"
+       ]
+      },
+      {
        "title": "Nebius Surges 10%, CoreWeave Gains 6% After Dylan Patel Says They’ve ‘Struck Gold’; IREN Rises 3%",
        "url": "https://247wallst.com/investing/2026/12/03/nebius-surges-10-coreweave-gains-6-after-dylan-patel-says-theyve-struck-gold-iren-rises-3/",
        "source": "24/7 Wall St.",
@@ -11857,71 +11895,16 @@
         "CRWV",
         "NBIS"
        ]
-      },
-      {
-       "title": "Nebius Soars 10% on Snowflake Expansion: Enterprise Pipeline Is “Turning Into Live Customers”",
-       "url": "https://www.tikr.com/blog/nebius-soars-10-on-snowflake-expansion-enterprise-pipeline-is-turning-into-live-customers?ref=yahoofinance&tlnk=yf-261203-mq53xv6c",
-       "source": "TIKR",
-       "time": "2026-12-03T15:58:24Z",
-       "category": "หุ้นรายตัว",
-       "sent": 1,
-       "topics": [],
-       "symbols": [
-        "NBIS"
-       ]
-      },
-      {
-       "title": "What the Hearing Means for Nvidia Stock",
-       "url": "https://www.barrons.com/livecoverage/nvidia-jensen-huang-senate-testimony-watch/card/what-the-hearing-means-for-nvidia-stock-J1IrllAdoFHuJ3tnPoEL?siteid=yhoof2&yptr=yahoo",
-       "source": "Barrons.com",
-       "time": "2026-12-03T15:11:57Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [
-        "ชิป"
-       ],
-       "symbols": [
-        "NBIS",
-        "NVDA"
-       ]
-      },
-      {
-       "title": "CoreWeave Has Plummeted 27% Year-to-Date: Following Downward Revisions This Pro Analyst Still Predicts 245% Gains",
-       "url": "https://247wallst.com/investing/2026/12/03/coreweave-has-plummeted-27-year-to-date-following-downward-revisions-this-pro-analyst-still-predicts-245-gains/",
-       "source": "24/7 Wall St.",
-       "time": "2026-12-03T12:15:19Z",
-       "category": "หุ้นรายตัว",
-       "sent": 1,
-       "topics": [],
-       "symbols": [
-        "CRWV",
-        "NBIS"
-       ]
-      },
-      {
-       "title": "CoreWeave's $39B CapEx Ambitions: Can AI Demand Justify the Spend?",
-       "url": "https://finance.yahoo.com/technology/ai/articles/coreweaves-39b-capex-ambitions-ai-112100255.html",
-       "source": "Zacks",
-       "time": "2026-12-03T11:21:00Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [
-        "AI"
-       ],
-       "symbols": [
-        "CRWV",
-        "NBIS"
-       ]
       }
      ],
-     "news_score": 3
+     "news_score": 1
     },
     {
      "symbol": "ORCL",
      "name": "Oracle",
-     "price": 107.67,
-     "change": 0.48,
-     "pct": 0.45,
+     "price": 107.69,
+     "change": 0.5,
+     "pct": 0.47,
      "unit": "%",
      "date": "2026-12-03",
      "series": [
@@ -12014,7 +11997,7 @@
       110.44,
       109.23,
       107.19,
-      107.67
+      107.69
      ],
      "rsi": 41.8,
      "sma50": 126.02,
@@ -12022,9 +12005,9 @@
      "high52": 246.38,
      "low52": 101.19,
      "pos52": 4.0,
-     "ret1m": -14.68,
-     "ret3m": -29.84,
-     "ret1y": -49.09,
+     "ret1m": -14.66,
+     "ret3m": -29.83,
+     "ret1y": -49.08,
      "signals": [
       {
        "name": "แนวโน้มระยะกลาง",
@@ -12059,7 +12042,7 @@
          "แนวรับเดิม"
         ],
         "strength": 1,
-        "dist_pct": 5.7
+        "dist_pct": 5.8
        }
       ],
       "atr": 7.17,
@@ -12068,9 +12051,9 @@
       "target": 193.93,
       "rr": 10.1
      },
-     "pe": 16.88,
+     "pe": 16.8,
      "fpe": 9.74,
-     "mcap": 335683616768,
+     "mcap": 335745974272,
      "target": 236.18,
      "targetLow": 110.0,
      "targetHigh": 400.0,
@@ -12161,7 +12144,7 @@
        {
         "group": "analyst",
         "name": "ส่วนต่างถึงราคาเป้าหมายเฉลี่ย",
-        "value": "+119.4%",
+        "value": "+119.3%",
         "text": "เป้าหมายสูงกว่าราคาพอสมควร",
         "score": 1
        },
@@ -12254,71 +12237,68 @@
      },
      "news": [
       {
-       "title": "Snowflake Admits It: “AI Margins Are Lower.” The Microsoft Contract Is Great News, But It Can’t Save Snowflake From a Less-Profitable Future",
-       "url": "https://www.tikr.com/blog/snowflake-admits-it-ai-margins-are-lower-the-microsoft-contract-is-great-news-but-it-cant-save-snowflake-from-a-less-profitable-future?ref=yahoofinance&tlnk=yf-261203-jh3gpr3q",
-       "source": "TIKR",
-       "time": "2026-12-03T20:35:40Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [
-        "AI",
-        "ผลประกอบการ"
-       ],
-       "symbols": [
-        "MSFT",
-        "ORCL"
-       ]
-      },
-      {
-       "title": "Cloudflare CEO’s Ominous Cryptography Tweet Nukes Bitcoin",
-       "url": "https://app.moby.co/home/news/news-cloudflare-ceos-ominous-cryptography-tweet-nukes-bitcoin?utm_source=yahoo_finance&utm_medium=rss",
-       "source": "Moby",
-       "time": "2026-12-03T19:34:47Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [],
-       "symbols": [
-        "ORCL"
-       ]
-      },
-      {
-       "title": "Quantum warning sends Bitcoin to $52K",
-       "url": "http://videos.coindesk.com/previews/MZP1ak46",
-       "source": "CoinDesk",
-       "time": "2026-12-03T18:34:46Z",
+       "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+       "url": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW",
+       "source": "Stocktwits",
+       "time": "2026-12-04T06:10:13Z",
        "category": "หุ้นรายตัว",
        "sent": -1,
+       "topics": [
+        "AI",
+        "ชิป"
+       ],
+       "symbols": [
+        "AMD",
+        "ORCL"
+       ]
+      },
+      {
+       "title": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
+       "url": "https://www.cryptoprowl.com/releases/01-quantum-says-its-quantum-safe-products-are-ready-as-nsa-urges-faster-encryption-upgrades-8214",
+       "source": "CryptoProwl",
+       "time": "2026-12-04T04:58:00Z",
+       "category": "หุ้นรายตัว",
+       "sent": 1,
        "topics": [],
        "symbols": [
         "ORCL"
        ]
       },
       {
-       "title": "Nebius Surges 10%, CoreWeave Gains 6% After Dylan Patel Says They’ve ‘Struck Gold’; IREN Rises 3%",
-       "url": "https://247wallst.com/investing/2026/12/03/nebius-surges-10-coreweave-gains-6-after-dylan-patel-says-theyve-struck-gold-iren-rises-3/",
-       "source": "24/7 Wall St.",
-       "time": "2026-12-03T16:57:06Z",
-       "category": "หุ้นรายตัว",
-       "sent": 1,
-       "topics": [
-        "ทองคำ"
-       ],
-       "symbols": [
-        "CRWV",
-        "NBIS",
-        "ORCL"
-       ]
-      },
-      {
-       "title": "Top Midday Stories: Major Tech Firms Back US Push for Post-Quantum Cybersecurity; Meta Faces EU Scrutiny Over Failure to Address Scam Ads",
-       "url": "https://finance.yahoo.com/technology/articles/top-midday-stories-major-tech-165453238.html",
-       "source": "MT Newswires",
-       "time": "2026-12-03T16:54:53Z",
+       "title": "With the World's Biggest Tech Stocks Down as Much as 57%, Here's What the Most Popular Market Indicators Are Signaling",
+       "url": "https://www.fool.com/investing/2026/12/03/with-the-world-s-biggest-tech-stocks-down-as-much-as-57-here-s-what-the-most-popular-market-indicators-are-signaling/",
+       "source": "Motley Fool",
+       "time": "2026-12-04T04:31:20Z",
        "category": "หุ้นรายตัว",
        "sent": 0,
        "topics": [],
        "symbols": [
-        "META",
+        "ORCL"
+       ]
+      },
+      {
+       "title": "Opinion: Oracle’s Abilene AI Data Center Will Earn “Nothing”, Just 10-11 Billion a Year on a $70 Billion Build, per Ed Zitron",
+       "url": "https://www.tikr.com/blog/opinion-oracles-abilene-ai-data-center-will-earn-nothing-just-10-11-billion-a-year-on-a-70-billion-build-per-ed-zitron?ref=yahoofinance&tlnk=yf-261204-p43vfg2x",
+       "source": "TIKR",
+       "time": "2026-12-04T04:29:35Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [
+        "AI"
+       ],
+       "symbols": [
+        "ORCL"
+       ]
+      },
+      {
+       "title": "Asure: 3 Key Takeaways for Long-Term Investors",
+       "url": "https://www.fool.com/earnings/takeaways/2026/12/03/asure-3-key-takeaways-for-long-term-investors/",
+       "source": "Motley Fool",
+       "time": "2026-12-04T03:47:08Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [],
+       "symbols": [
         "ORCL"
        ]
       }
@@ -12676,10 +12656,10 @@
      },
      "news": [
       {
-       "title": "Palantir Stock Monitors Multiple Buy Points. Wall Street Watches.",
-       "url": "https://www.investors.com/research/ibd-stock-analysis/palantir-stock-pltr-monitors-multiple-buy-points-wall-street-watches/?src=A00220&yptr=yahoo",
-       "source": "Investor's Business Daily",
-       "time": "2026-12-03T19:10:05Z",
+       "title": "Cathie Wood Just Sold $7 Million of Palantir Across 2 ARK Funds",
+       "url": "https://www.tikr.com/blog/cathie-wood-just-sold-7-million-of-palantir-across-2-ark-funds?ref=yahoofinance&tlnk=yf-261204-jgh5pxr7",
+       "source": "TIKR",
+       "time": "2026-12-04T08:48:01Z",
        "category": "หุ้นรายตัว",
        "sent": 0,
        "topics": [],
@@ -12688,10 +12668,10 @@
        ]
       },
       {
-       "title": "C3.ai Stock Plunges 19% After Hours as It Pulls Its Full-Year Forecast",
-       "url": "https://247wallst.com/investing/2026/12/03/c3-ai-stock-plunges-19-after-hours-as-it-pulls-its-full-year-forecast/",
-       "source": "24/7 Wall St.",
-       "time": "2026-12-03T18:38:29Z",
+       "title": "Palantir’s Louis Mosley reveals his AI fear: ‘What if we no longer live in a world where the West can be sovereign over its own fate?’",
+       "url": "https://finance.yahoo.com/technology/ai/articles/palantir-louis-mosley-reveals-ai-080000591.html",
+       "source": "Fortune",
+       "time": "2026-12-04T08:00:00Z",
        "category": "หุ้นรายตัว",
        "sent": -1,
        "topics": [
@@ -12702,49 +12682,45 @@
        ]
       },
       {
-       "title": "Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%",
-       "url": "https://247wallst.com/investing/2026/12/03/ondas-gains-5-as-it-unveils-palantir-backed-ai-battle-planning-platform-red-cat-climbs-7-unusual-machines-rises-6/",
-       "source": "24/7 Wall St.",
-       "time": "2026-12-03T17:51:02Z",
+       "title": "Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day",
+       "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-buys-stake-in-crcl-coin-stocks-amid-crypto-selloff-offloads-technology-stocks-for-a-second-day/cN54ZKnR9rQ",
+       "source": "Stocktwits",
+       "time": "2026-12-04T05:33:01Z",
        "category": "หุ้นรายตัว",
-       "sent": 1,
-       "topics": [
-        "AI"
-       ],
+       "sent": -1,
+       "topics": [],
        "symbols": [
         "PLTR"
        ]
       },
       {
-       "title": "Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners",
-       "url": "https://www.investors.com/news/technology/ai-stocks-amazon-stock-ai-outlook-2027-morgan-stanley/?src=A00220&yptr=yahoo",
-       "source": "Investor's Business Daily",
-       "time": "2026-12-03T17:41:09Z",
-       "category": "หุ้นรายตัว",
-       "sent": 1,
-       "topics": [
-        "AI"
-       ],
-       "symbols": [
-        "PLTR"
-       ]
-      },
-      {
-       "title": "Palantir Stock Advance Sets Up Profit Opportunity With A Bull Put Spread",
-       "url": "https://www.investors.com/research/options/palantir-stock-pltr-tech-ai-markets-options-income-investing/?src=A00220&yptr=yahoo",
-       "source": "Investor's Business Daily",
-       "time": "2026-12-03T17:26:07Z",
+       "title": "Cathie Wood sells $10.9 million of surging AI stock",
+       "url": "https://www.thestreet.com/investing/stocks/cathie-wood-sells-10-9-million-of-surging-ai-stock-palantir-pltr",
+       "source": "TheStreet",
+       "time": "2026-12-03T22:28:55Z",
        "category": "หุ้นรายตัว",
        "sent": 0,
        "topics": [
-        "ผลประกอบการ"
+        "AI"
        ],
+       "symbols": [
+        "PLTR"
+       ]
+      },
+      {
+       "title": "Palantir Stock Monitors Multiple Buy Points. Wall Street Watches.",
+       "url": "https://www.investors.com/research/ibd-stock-analysis/palantir-stock-pltr-monitors-multiple-buy-points-wall-street-watches/?src=A00220&yptr=yahoo",
+       "source": "Investor's Business Daily",
+       "time": "2026-12-03T21:13:04Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [],
        "symbols": [
         "PLTR"
        ]
       }
      ],
-     "news_score": 1
+     "news_score": -2
     },
     {
      "symbol": "CRM",
@@ -12910,7 +12886,7 @@
      "pe": 16.73,
      "fpe": 11.41,
      "mcap": 150510239744,
-     "target": 262.07,
+     "target": 255.31,
      "targetLow": 165.0,
      "targetHigh": 475.0,
      "nAnalysts": 50,
@@ -13000,7 +12976,7 @@
        {
         "group": "analyst",
         "name": "ส่วนต่างถึงราคาเป้าหมายเฉลี่ย",
-        "value": "+43.3%",
+        "value": "+39.6%",
         "text": "เป้าหมายสูงกว่าราคาพอสมควร",
         "score": 1
        },
@@ -13087,39 +13063,10 @@
      },
      "news": [
       {
-       "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-       "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
-       "source": "Yahoo Finance Video",
-       "time": "2026-12-03T16:33:17Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [
-        "AI"
-       ],
-       "symbols": [
-        "CRM"
-       ]
-      },
-      {
-       "title": "While Salesforce plummets, Snowflake is 'clearly benefiting' from AI: Q3 earnings",
-       "url": "https://finance.yahoo.com/video/while-salesforce-plummets-snowflake-is-clearly-benefiting-from-ai-q3-earnings-151106888.html",
-       "source": "Yahoo Finance Video",
-       "time": "2026-12-03T15:11:06Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [
-        "AI",
-        "ผลประกอบการ"
-       ],
-       "symbols": [
-        "CRM"
-       ]
-      },
-      {
-       "title": "Salesforce stock slides as outlook renews AI competition fears",
-       "url": "https://finance.yahoo.com/video/salesforce-stock-slides-as-outlook-renews-ai-competition-fears-141240744.html",
-       "source": "Yahoo Finance Video",
-       "time": "2026-12-03T14:12:40Z",
+       "title": "Jensen Huang’s Grilling By Congress, AI Encryption Warning And Salesforce Results Kept Investors Busy",
+       "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-s-grilling-by-congress-ai-encryption-warning-and-salesforce-results-kept-investors-busy/cN54r5LR9rn",
+       "source": "Stocktwits",
+       "time": "2026-12-04T09:42:08Z",
        "category": "หุ้นรายตัว",
        "sent": -1,
        "topics": [
@@ -13130,10 +13077,39 @@
        ]
       },
       {
-       "title": "Salesforce stock falls sharply after Q4 revenue, profit guidance miss estimates",
-       "url": "https://finance.yahoo.com/markets/article/salesforce-stock-falls-sharply-after-q4-revenue-profit-guidance-miss-estimates-211629593.html",
-       "source": "Yahoo Finance",
-       "time": "2026-12-02T21:16:29Z",
+       "title": "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-salesforce-074600231.html",
+       "source": "Zacks",
+       "time": "2026-12-04T07:46:00Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [
+        "ชิป"
+       ],
+       "symbols": [
+        "CRM",
+        "TSM"
+       ]
+      },
+      {
+       "title": "3 US Industrial Stocks Built for the AI Infrastructure Shift",
+       "url": "https://finance.yahoo.com/technology/ai/articles/3-us-industrial-stocks-built-043502532.html",
+       "source": "Simply Wall St.",
+       "time": "2026-12-04T04:35:02Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [
+        "AI"
+       ],
+       "symbols": [
+        "CRM"
+       ]
+      },
+      {
+       "title": "Salesforce Just Dropped 11% After Earnings. Is It Time to Sell, or Load Up?",
+       "url": "https://www.tikr.com/blog/salesforce-just-dropped-11-after-earnings-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261203-jqr7m24m",
+       "source": "TIKR",
+       "time": "2026-12-04T01:42:59Z",
        "category": "หุ้นรายตัว",
        "sent": -1,
        "topics": [
@@ -13144,13 +13120,15 @@
        ]
       },
       {
-       "title": "Stock Market Today: Dow Slips As Nasdaq Rebounds; Encryption Fears Spread To Big Banks (Live Coverage)",
-       "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-bitcoin-dives-cybersecurity-nvidia-jensen-huang-senate-hearing/?src=A00220&yptr=yahoo",
-       "source": "Investor's Business Daily",
-       "time": "2026-12-03T20:23:42Z",
+       "title": "Salesforce (CRM) Stock Slides After Q3 Earnings: Buy the Dip?",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-stock-slides-q3-235900262.html",
+       "source": "Zacks",
+       "time": "2026-12-03T23:59:00Z",
        "category": "หุ้นรายตัว",
        "sent": -1,
-       "topics": [],
+       "topics": [
+        "ผลประกอบการ"
+       ],
        "symbols": [
         "CRM"
        ]
@@ -13496,6 +13474,31 @@
      },
      "news": [
       {
+       "title": "Musk Promises Robotaxi “Highway Operations Coming Soon” as Tesla Passes 10 Million Autonomous Miles",
+       "url": "https://www.tikr.com/blog/musk-promises-robotaxi-highway-operations-coming-soon-as-tesla-passes-10-million-autonomous-miles?ref=yahoofinance&tlnk=yf-261204-xxjqw3h9",
+       "source": "TIKR",
+       "time": "2026-12-04T06:06:57Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [],
+       "symbols": [
+        "TSLA",
+        "UBER"
+       ]
+      },
+      {
+       "title": "DoorDash Is Buying Instacart’s $37 Billion of Orders. Uber’s Grocery Business Runs at About $15 Billion",
+       "url": "https://www.tikr.com/blog/doordash-is-buying-instacarts-37-billion-of-orders-ubers-grocery-business-runs-at-about-15-billion?ref=yahoofinance&tlnk=yf-261204-cr366mmq",
+       "source": "TIKR",
+       "time": "2026-12-04T05:05:58Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [],
+       "symbols": [
+        "UBER"
+       ]
+      },
+      {
        "title": "Sally Beauty teams with Uber for value-focused holiday campaign",
        "url": "https://www.marketingdive.com/news/sally-beauty-teams-with-uber-for-value-focused-holiday-campaign/876209/",
        "source": "Marketing Dive",
@@ -13528,32 +13531,6 @@
        "sent": 0,
        "topics": [],
        "symbols": [
-        "UBER"
-       ]
-      },
-      {
-       "title": "Shots Fired: Jim Chanos Says Tesla’s FSD Is “Still at Level 2” After 12 Years",
-       "url": "https://www.tikr.com/blog/jim-chanos-tesla-fsd-level-2-robotaxi-valuation?ref=yahoofinance&tlnk=yf-261203-48375g4j",
-       "source": "TIKR",
-       "time": "2026-12-03T13:32:40Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [],
-       "symbols": [
-        "TSLA",
-        "UBER"
-       ]
-      },
-      {
-       "title": "DoorDash Fell 10% in a Month. Is Amazon’s Uber Eats Deal Really That Bad?",
-       "url": "https://www.tikr.com/blog/doordash-fell-10-in-a-month-is-amazons-uber-eats-deal-really-that-bad?ref=yahoofinance&tlnk=yf-261203-vgj48wq4",
-       "source": "TIKR",
-       "time": "2026-12-03T12:36:00Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [],
-       "symbols": [
-        "AMZN",
         "UBER"
        ]
       }
@@ -13712,10 +13689,10 @@
       "target": 126.74,
       "rr": 10.1
      },
-     "pe": 33.73,
+     "pe": 34.69,
      "fpe": 21.43,
      "mcap": 65915957248,
-     "target": 123.55,
+     "target": 123.03,
      "targetLow": 59.0,
      "targetHigh": 170.0,
      "nAnalysts": 31,
@@ -13798,7 +13775,7 @@
        {
         "group": "analyst",
         "name": "ส่วนต่างถึงราคาเป้าหมายเฉลี่ย",
-        "value": "+68.8%",
+        "value": "+68.1%",
         "text": "เป้าหมายสูงกว่าราคาพอสมควร",
         "score": 1
        },
@@ -13891,15 +13868,49 @@
      },
      "news": [
       {
-       "title": "A new crypto winter: bitcoin plunges on AI encryption fears",
-       "url": "https://finance.yahoo.com/video/a-new-crypto-winter-bitcoin-plunges-on-ai-encryption-fears-171731597.html",
-       "source": "Yahoo Finance Video",
-       "time": "2026-12-03T17:17:31Z",
+       "title": "Robinhood Is the Real Loser in California’s Suit Calling Kalshi an Illegal Sports Platform",
+       "url": "https://www.tikr.com/blog/robinhood-is-the-real-loser-in-californias-suit-calling-kalshi-an-illegal-sports-platform?ref=yahoofinance&tlnk=yf-261204-8p47m7vv",
+       "source": "TIKR",
+       "time": "2026-12-04T05:23:34Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [],
+       "symbols": [
+        "HOOD"
+       ]
+      },
+      {
+       "title": "Morgan Stanley Sees Robinhood Buying Opportunity in Crypto Selloff",
+       "url": "https://www.cryptoprowl.com/releases/morgan-stanley-sees-robinhood-buying-opportunity-in-crypto-selloff-8212",
+       "source": "CryptoProwl",
+       "time": "2026-12-04T01:22:00Z",
        "category": "หุ้นรายตัว",
        "sent": -1,
-       "topics": [
-        "AI"
-       ],
+       "topics": [],
+       "symbols": [
+        "HOOD"
+       ]
+      },
+      {
+       "title": "CFTC Moves To Limit Prediction Market Promotions, Incentives With New Rules",
+       "url": "https://www.investors.com/news/prediction-markets-cftc-marketing-incentive-rules-sports-betting-gambling-kalshi-polymarket/?src=A00220&yptr=yahoo",
+       "source": "Investor's Business Daily",
+       "time": "2026-12-03T22:07:46Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [],
+       "symbols": [
+        "HOOD"
+       ]
+      },
+      {
+       "title": "Wall Street Is Preparing for a Stock Market That Never Sleeps",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-preparing-stock-market-220021463.html",
+       "source": "Bloomberg",
+       "time": "2026-12-03T22:00:21Z",
+       "category": "หุ้นรายตัว",
+       "sent": 0,
+       "topics": [],
        "symbols": [
         "HOOD"
        ]
@@ -13915,255 +13926,187 @@
        "symbols": [
         "HOOD"
        ]
-      },
-      {
-       "title": "Robinhood's Weekend Trading Plan Matters Less Than You Think",
-       "url": "https://www.fool.com/investing/2026/12/03/robinhood-weekend-trading-plan/",
-       "source": "Motley Fool",
-       "time": "2026-12-03T20:53:02Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [],
-       "symbols": [
-        "HOOD"
-       ]
-      },
-      {
-       "title": "Bitcoin Nears ‘Death Cross.’ Crypto’s Existential Threat Could Come Faster Than Anyone Imagined.",
-       "url": "https://www.barrons.com/articles/bitcoin-crash-xrp-ethereum-price-mstr-stock-02ebe520?siteid=yhoof2&yptr=yahoo",
-       "source": "Barrons.com",
-       "time": "2026-12-03T19:10:00Z",
-       "category": "หุ้นรายตัว",
-       "sent": 0,
-       "topics": [],
-       "symbols": [
-        "HOOD"
-       ]
-      },
-      {
-       "title": "Robinhood (HOOD) Beats Expectations Driven by Record Net New Deposits and Revenue",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-hood-beats-expectations-driven-160028553.html",
-       "source": "Insider Monkey",
-       "time": "2026-12-03T16:00:28Z",
-       "category": "หุ้นรายตัว",
-       "sent": 1,
-       "topics": [
-        "ผลประกอบการ"
-       ],
-       "symbols": [
-        "HOOD"
-       ]
       }
      ],
-     "news_score": -1
+     "news_score": -2
     }
    ]
   }
  ],
  "news": [
   {
-   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
+   "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Business",
-   "time": "2026-12-03T21:15:15Z",
+   "time": "2026-12-04T10:51:22Z",
    "category": "ตลาดและเศรษฐกิจ",
    "sent": 0,
+   "topics": [
+    "เงินเฟ้อ"
+   ],
+   "symbols": []
+  },
+  {
+   "title": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
+   "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html",
+   "source": "Investing.com",
+   "time": "2026-12-04T10:42:10Z",
+   "category": "หุ้นรายตัว",
+   "sent": -1,
    "topics": [
     "AI",
-    "ชิป"
-   ],
-   "symbols": []
-  },
-  {
-   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-   "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-   "source": "CNBC",
-   "time": "2026-12-03T21:13:49Z",
-   "category": "ตลาดและเศรษฐกิจ",
-   "sent": 0,
-   "topics": [
-    "เฟดและดอกเบี้ย"
-   ],
-   "symbols": []
-  },
-  {
-   "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
-   "url": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
-   "source": "CNBC Tech",
-   "time": "2026-12-03T21:09:30Z",
-   "category": "เทคโนโลยี",
-   "sent": 0,
-   "topics": [],
-   "symbols": []
-  },
-  {
-   "title": "Alphabet: Stock to Avoid or Once-in-a-Decade Buying Opportunity?",
-   "url": "https://www.fool.com/investing/2026/12/03/alphabet-stock-to-avoid-or-once-in-a-decade-buying-opportunity/",
-   "source": "Motley Fool",
-   "time": "2026-12-03T21:05:01Z",
-   "category": "หุ้นรายตัว",
-   "sent": 0,
-   "topics": [],
-   "symbols": [
-    "GOOGL"
-   ]
-  },
-  {
-   "title": "Nvidia's Huang Faced a Grilling in Congress. Stocks Were Mixed.",
-   "url": "https://www.ibtimes.com/stocks-mixed-nvidia-testimony-tesla-spacex-merger-3810499",
-   "source": "International Business Times",
-   "time": "2026-12-03T21:04:24Z",
-   "category": "ตลาดและเศรษฐกิจ",
-   "sent": 0,
-   "topics": [
-    "ชิป"
-   ],
-   "symbols": [
-    "NVDA"
-   ]
-  },
-  {
-   "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
-   "source": "Reuters",
-   "time": "2026-12-03T21:00:30Z",
-   "category": "หุ้นรายตัว",
-   "sent": 0,
-   "topics": [
-    "ชิป"
-   ],
-   "symbols": [
-    "AMD",
-    "NVDA"
-   ]
-  },
-  {
-   "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
-   "url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
-   "source": "CNBC Tech",
-   "time": "2026-12-03T20:55:47Z",
-   "category": "เทคโนโลยี",
-   "sent": 0,
-   "topics": [],
-   "symbols": [
-    "AMZN"
-   ]
-  },
-  {
-   "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today",
-   "url": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html",
-   "source": "Yahoo Finance",
-   "time": "2026-12-03T20:53:44Z",
-   "category": "หุ้นรายตัว",
-   "sent": 0,
-   "topics": [
-    "ชิป"
-   ],
-   "symbols": [
-    "NVDA"
-   ]
-  },
-  {
-   "title": "Update: US Equity Indexes Mixed Amid Huang's Senate Hearing; Bitcoin Sinks Amid Cryptography Warning",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-amid-205257406.html",
-   "source": "MT Newswires",
-   "time": "2026-12-03T20:52:57Z",
-   "category": "ตลาดและเศรษฐกิจ",
-   "sent": -1,
-   "topics": [],
-   "symbols": []
-  },
-  {
-   "title": "Market Sell-Off: 2 Consumer Tech Giants Trading Below 20 Times Forward Earnings",
-   "url": "https://www.fool.com/investing/2026/12/03/market-sell-off-2-consumer-tech-giants-trading-below-20-times-forward-earnings/",
-   "source": "Motley Fool",
-   "time": "2026-12-03T20:50:02Z",
-   "category": "หุ้นรายตัว",
-   "sent": -1,
-   "topics": [
+    "ชิป",
     "ผลประกอบการ"
    ],
    "symbols": [
-    "META"
+    "AVGO"
    ]
   },
   {
-   "title": "Tesla’s Annual Meeting: Don’t Expect Much SpaceX Merger Talk, Barclays Says",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/tesla-s-annual-meeting-don-t-expect-much-spacex-merger-talk-barclays-says-kbf1nk5AV9udZ1Prq0dT?siteid=yhoof2&yptr=yahoo",
-   "source": "The Wall Street Journal",
-   "time": "2026-12-03T20:49:58Z",
-   "category": "หุ้นรายตัว",
-   "sent": 0,
-   "topics": [],
-   "symbols": [
-    "SPCX",
-    "TSLA"
-   ]
-  },
-  {
-   "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-   "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-   "source": "CNBC Tech",
-   "time": "2026-12-03T20:49:14Z",
-   "category": "เทคโนโลยี",
-   "sent": 0,
+   "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-ceo-jensen-huang-crowdstrike-palo-alto-anthropic-jobs-report/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "time": "2026-12-04T10:38:23Z",
+   "category": "ตลาดและเศรษฐกิจ",
+   "sent": -1,
    "topics": [
     "AI"
    ],
    "symbols": []
   },
   {
-   "title": "Why Netskope Stock Is Rocketing Higher Today",
-   "url": "https://www.fool.com/investing/2026/12/03/why-netskope-stock-is-rocketing-higher-today/",
+   "title": "Wall St futures retreat as OpenAI report rekindles AI concerns",
+   "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html",
+   "source": "Reuters",
+   "time": "2026-12-04T10:37:40Z",
+   "category": "หุ้นรายตัว",
+   "sent": -1,
+   "topics": [
+    "AI"
+   ],
+   "symbols": [
+    "AVGO"
+   ]
+  },
+  {
+   "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+   "source": "CNBC Tech",
+   "time": "2026-12-04T10:35:14Z",
+   "category": "เทคโนโลยี",
+   "sent": -1,
+   "topics": [
+    "AI",
+    "ชิป",
+    "ผลประกอบการ"
+   ],
+   "symbols": []
+  },
+  {
+   "title": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks",
+   "url": "https://www.fool.com/investing/2026/12/04/president-trump-team-buys-2-popular-ai-stocks/",
    "source": "Motley Fool",
-   "time": "2026-12-03T20:39:15Z",
-   "category": "ตลาดและเศรษฐกิจ",
-   "sent": 0,
-   "topics": [],
-   "symbols": []
-  },
-  {
-   "title": "How Warren Buffett’s stock-selection strategy can live forever",
-   "url": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "2026-12-03T20:36:00Z",
-   "category": "ตลาดและเศรษฐกิจ",
-   "sent": 0,
-   "topics": [],
-   "symbols": []
-  },
-  {
-   "title": "Snowflake Admits It: “AI Margins Are Lower.” The Microsoft Contract Is Great News, But It Can’t Save Snowflake From a Less-Profitable Future",
-   "url": "https://www.tikr.com/blog/snowflake-admits-it-ai-margins-are-lower-the-microsoft-contract-is-great-news-but-it-cant-save-snowflake-from-a-less-profitable-future?ref=yahoofinance&tlnk=yf-261203-jh3gpr3q",
-   "source": "TIKR",
-   "time": "2026-12-03T20:35:40Z",
+   "time": "2026-12-04T10:17:01Z",
    "category": "หุ้นรายตัว",
    "sent": 0,
    "topics": [
-    "AI",
-    "ผลประกอบการ"
+    "AI"
+   ],
+   "symbols": [
+    "MU"
+   ]
+  },
+  {
+   "title": "3 Canadian AI Stocks To Own In December 2026",
+   "url": "https://finance.yahoo.com/technology/ai/articles/3-canadian-ai-stocks-own-101305911.html",
+   "source": "Simply Wall St.",
+   "time": "2026-12-04T10:13:05Z",
+   "category": "หุ้นรายตัว",
+   "sent": 0,
+   "topics": [
+    "AI"
    ],
    "symbols": [
     "MSFT"
    ]
   },
   {
-   "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
-   "url": "https://www.fool.com/investing/2026/12/03/what-will-greg-abel-do-with-berkshire-hathaway-s-usd377-4-billion-cash-pile-after-warren-buffett/",
-   "source": "Motley Fool",
-   "time": "2026-12-03T20:35:01Z",
+   "title": "Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning",
+   "url": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-goldman-scotiabank-see-bargains-in-mu-and-meta-stocks-while-tmus-faces-a-starlink-reckoning/cN54sU0R9rF",
+   "source": "Stocktwits",
+   "time": "2026-12-04T10:11:54Z",
    "category": "หุ้นรายตัว",
    "sent": 0,
    "topics": [],
    "symbols": [
-    "GOOGL"
+    "MU"
    ]
   },
   {
-   "title": "4 High-Yield Dividend Stocks Wall Street Gave Up On That Kept Raising Their Payouts",
-   "url": "https://247wallst.com/investing/2026/12/03/4-high-yield-dividend-stocks-wall-street-gave-up-on-that-kept-raising-their-payouts/",
-   "source": "24/7 Wall St.",
-   "time": "2026-12-03T20:32:11Z",
+   "title": "Bitcoin hits two-year low over AI encryption fears",
+   "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "time": "2026-12-04T10:09:32Z",
+   "category": "ตลาดและเศรษฐกิจ",
+   "sent": -1,
+   "topics": [
+    "AI"
+   ],
+   "symbols": []
+  },
+  {
+   "title": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens",
+   "url": "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html",
+   "source": "Yahoo Finance",
+   "time": "2026-12-04T10:08:24Z",
+   "category": "หุ้นรายตัว",
+   "sent": 0,
+   "topics": [],
+   "symbols": [
+    "MSFT"
+   ]
+  },
+  {
+   "title": "Sterling today: Pound at 19-month low as risk-off lifts dollar, U.S. payrolls loom",
+   "url": "https://finance.yahoo.com/markets/currencies/articles/sterling-today-pound-19-month-100809265.html",
+   "source": "Investing.com",
+   "time": "2026-12-04T10:08:09Z",
+   "category": "ตลาดและเศรษฐกิจ",
+   "sent": -1,
+   "topics": [],
+   "symbols": []
+  },
+  {
+   "title": "1 Stat That Makes Apple Hard to Ignore This December",
+   "url": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/",
+   "source": "Motley Fool",
+   "time": "2026-12-04T10:05:02Z",
+   "category": "หุ้นรายตัว",
+   "sent": 0,
+   "topics": [],
+   "symbols": [
+    "AAPL"
+   ]
+  },
+  {
+   "title": "Europe's STOXX 600 muted ahead of US jobs data; AI growth doubts hit tech",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-tech-weakness-081030034.html",
+   "source": "Reuters",
+   "time": "2026-12-04T10:02:57Z",
+   "category": "หุ้นรายตัว",
+   "sent": 0,
+   "topics": [
+    "AI"
+   ],
+   "symbols": [
+    "ASML"
+   ]
+  },
+  {
+   "title": "Fed interest rate outlook set to test US stock market's rebound ",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/fed-interest-rate-outlook-set-100149694.html",
+   "source": "Reuters",
+   "time": "2026-12-04T10:01:49Z",
    "category": "ตลาดและเศรษฐกิจ",
    "sent": 0,
    "topics": [
@@ -14172,97 +14115,143 @@
    "symbols": []
   },
   {
-   "title": "Should you worry about AI cracking the encryption on your bank account? Here’s what to know.",
-   "url": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "2026-12-03T20:32:00Z",
+   "title": "Lululemon Looks Tempting Ahead of Earnings. Don’t Fall for the Trap.",
+   "url": "https://www.barrons.com/articles/lululemon-tempting-earnings-stock-trap-6ad487d3?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "time": "2026-12-04T10:00:00Z",
    "category": "ตลาดและเศรษฐกิจ",
    "sent": -1,
    "topics": [
-    "AI"
+    "ผลประกอบการ"
    ],
    "symbols": []
   },
   {
-   "title": "Ondas (ONDS) Unveils AI Defense Upgrade, Is The 45% Undervaluation Case Convincing?",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTmpWYnZ2UzJ4ZDB5QU1DdkhYeDE3NkNSSnJTMG5MWFdZRndUalE2SzN2dzU1dGdDQkh6YlFLRHVHU0daT3pMQWZmaVByLUowbnhGRzZDM1ZJNWxiV2RzYjUwV1NnNGM4NDZsMkh2SV9Od3I5UzNxY1ZpRHdGckhjRllUdzRfT2lYYUdJcDg2cjVadDdwOXd3bDJoY0tHbVpzMWZjemhuY1EyaU5EX3JobF9rWXZUZ1ZhWjJ4VdIBwgFBVV95cUxPMlZkY2FfYk9FdXhKa3lHaGUxd3N1bm9tYkIzU2lKRUVPZ29rRG9sT2lhYXloVklJTWktbjNFNmlYVkZ6QmREM1BTUXpyM2Z0QzJaNVBvYjBqcHBGSGpIMmZDMkYyekkwdEJ5UFFKajE5bWRCcjlhYkJLODh3dXNnaUd3UEZDUG4xRUpoZEV5VUx4VTZBNzZVb1Y4d0pCNHhmS1pDUWFNU0VsMWlvREdobjJJOUI3NzNlaW9ldHo4UE9CQQ?oc=5",
-   "source": "Simply Wall St",
-   "time": "2026-12-03T20:15:13Z",
+   "title": "Escaping mold, humidity and toxic metals: 6 celebrities  talk about moving to save their health",
+   "url": "https://www.marketwatch.com/story/escaping-mold-humidity-and-toxic-metals-6-celebrities-talk-about-moving-to-save-their-health-2ba814bf?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "2026-12-04T09:58:00Z",
+   "category": "ตลาดและเศรษฐกิจ",
+   "sent": 0,
+   "topics": [],
+   "symbols": []
+  },
+  {
+   "title": "Stocks Falls as OpenAI Revenue Fears Spark Another Tech Rout",
+   "url": "https://www.barrons.com/livecoverage/stock-market-news-today-120426/card/stocks-falls-as-openai-revenue-fears-spark-another-tech-rout-sUZxeySPmILBZt5N2v26?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "time": "2026-12-04T09:53:35Z",
+   "category": "ตลาดและเศรษฐกิจ",
+   "sent": -1,
+   "topics": [
+    "AI",
+    "ผลประกอบการ"
+   ],
+   "symbols": []
+  },
+  {
+   "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+   "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+   "source": "CNBC",
+   "time": "2026-12-04T09:46:44Z",
+   "category": "ตลาดและเศรษฐกิจ",
+   "sent": 0,
+   "topics": [],
+   "symbols": []
+  },
+  {
+   "title": "Update: Market Chatter: ASML Reduces Planned Job Cuts at Dutch Tech Unit",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-asml-reduces-planned-094016380.html",
+   "source": "MT Newswires",
+   "time": "2026-12-04T09:40:16Z",
+   "category": "หุ้นรายตัว",
+   "sent": -1,
+   "topics": [
+    "ชิป"
+   ],
+   "symbols": [
+    "ASML"
+   ]
+  },
+  {
+   "title": "Market Chatter: Taiwan Semiconductor Manufacturing to Reassess Taiwan Expansion Sites Following Longtan Park Approval",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-taiwan-semiconductor-manufacturing-093507597.html",
+   "source": "MT Newswires",
+   "time": "2026-12-04T09:35:07Z",
+   "category": "หุ้นรายตัว",
+   "sent": 0,
+   "topics": [
+    "ชิป"
+   ],
+   "symbols": [
+    "TSM"
+   ]
+  },
+  {
+   "title": "JetBlue (JBLU) Stock May Be Undervalued Despite Fresh Analyst Upgrade",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbnVOSzlFNndnQXhGVDZULXEwOFpBWTk2aEUwaTJEN3lsdHEzeUF6Rk54WGhqdEtTYmdFZlZGSHhaSE1RaF9TNmhtTW9rOE9iZjlSRTMzY3FIZUlrVTNFbVhUNEtZUUtFOW5ScmNyRTVQM3hjRndDcFdQd0xyeWNKV1Q4Z1JGWVdXcGNqV2ZQS2NtaUpLamJEN3lwQzBVTVZ4?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2026-12-04T09:16:00Z",
    "category": "ธนาคารและนักวิเคราะห์",
    "sent": 1,
-   "topics": [
-    "AI"
-   ],
-   "symbols": []
-  },
-  {
-   "title": "Why Is Alphabet (GOOGL) Spending $17 Billion On A Georgia Data Center?",
-   "url": "https://finance.yahoo.com/technology/articles/why-alphabet-googl-spending-17-201439570.html",
-   "source": "Simply Wall St.",
-   "time": "2026-12-03T20:14:39Z",
-   "category": "หุ้นรายตัว",
-   "sent": 0,
    "topics": [],
-   "symbols": [
-    "GOOGL"
-   ]
-  },
-  {
-   "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
-   "url": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
-   "source": "CNBC Tech",
-   "time": "2026-12-03T20:11:59Z",
-   "category": "เทคโนโลยี",
-   "sent": 1,
-   "topics": [
-    "AI"
-   ],
    "symbols": []
   },
   {
-   "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
-   "url": "https://247wallst.com/investing/2026/12/03/jim-cramer-picks-micron-over-sk-hynix-as-both-rise-5-sandisk-surges-11/",
-   "source": "24/7 Wall St.",
-   "time": "2026-12-03T20:11:29Z",
-   "category": "หุ้นรายตัว",
-   "sent": 1,
+   "title": "Micron Stock Falls Premarket - Micron Technology (NASDAQ:MU)",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWFZ5UkMzV3NDNXIzLWczTWtUMlk3NXNvTG00VGxWNjFIZ0t2THROUEJ1dHo1NEc4bE9DTmUwWnpHdEx6Z2tqY2VtaTJjRGxOMURTVzRITFNoS2NNN2ZJb2dpR21JRjNSajJCWXFnSGN0WmtpR0JpME1qcnh1bDcxUDBxS2xQNUNYNUM3SFNndmpyMWY2eEtJb0Q0MTB1dlUyc3hB?oc=5",
+   "source": "Benzinga",
+   "time": "2026-12-04T09:15:07Z",
+   "category": "ธนาคารและนักวิเคราะห์",
+   "sent": -1,
    "topics": [
     "ชิป"
    ],
    "symbols": [
-    "MU",
-    "SNDK"
+    "MU"
    ]
   },
   {
-   "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
-   "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
-   "source": "Yahoo Finance Video",
-   "time": "2026-12-03T20:11:23Z",
-   "category": "หุ้นรายตัว",
-   "sent": 0,
-   "topics": [
-    "ชิป"
-   ],
-   "symbols": [
-    "NVDA"
-   ]
-  },
-  {
-   "title": "Big Tech’s encryption warning is rattling crypto markets. Here’s what needs to happen before bitcoin gets back to $60,000.",
-   "url": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "2026-12-03T19:57:00Z",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+   "source": "Yahoo Finance",
+   "time": "2026-12-04T09:04:32Z",
    "category": "ตลาดและเศรษฐกิจ",
    "sent": -1,
-   "topics": [],
+   "topics": [
+    "AI"
+   ],
    "symbols": []
   },
   {
-   "title": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
-   "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+   "title": "George Soros, Berkshire Hathaway and Another Famous Investor Own Apple. Here’s Who Sold Recently",
+   "url": "https://www.tikr.com/blog/george-soros-berkshire-hathaway-and-another-famous-investor-own-apple-heres-who-sold-recently?ref=yahoofinance&tlnk=yf-261204-v66v5f22",
+   "source": "TIKR",
+   "time": "2026-12-04T08:57:29Z",
+   "category": "หุ้นรายตัว",
+   "sent": 0,
+   "topics": [],
+   "symbols": [
+    "AAPL"
+   ]
+  },
+  {
+   "title": "European Markets Open Mixed, FTSE 100 Continues Record Run",
+   "url": "https://www.wsj.com/finance/stocks/asian-stocks-rally-need-fundamentals-beyond-buybacks-support-measures-ca8bdc4b?siteid=yhoof2&yptr=yahoo",
+   "source": "The Wall Street Journal",
+   "time": "2026-12-04T08:38:00Z",
+   "category": "หุ้นรายตัว",
+   "sent": 1,
+   "topics": [],
+   "symbols": [
+    "ASML"
+   ]
+  },
+  {
+   "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
+   "url": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
    "source": "MarketWatch",
-   "time": "2026-12-03T19:57:00Z",
+   "time": "2026-12-04T08:11:00Z",
    "category": "ตลาดและเศรษฐกิจ",
    "sent": 0,
    "topics": [
@@ -14274,48 +14263,145 @@
    ]
   },
   {
-   "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-   "source": "CNBC Tech",
-   "time": "2026-12-03T19:55:57Z",
-   "category": "เทคโนโลยี",
+   "title": "Bill Gates warns Congress AI will soon beat people at most tasks and erase many jobs for good",
+   "url": "https://finance.yahoo.com/technology/article/bill-gates-warns-congress-ai-will-soon-beat-people-at-most-tasks-and-erase-many-jobs-for-good-080200172.html",
+   "source": "Yahoo Finance",
+   "time": "2026-12-04T08:02:00Z",
+   "category": "หุ้นรายตัว",
    "sent": 0,
-   "topics": [],
+   "topics": [
+    "AI"
+   ],
    "symbols": [
-    "SPCX",
-    "TSLA"
+    "MSFT"
    ]
   },
   {
-   "title": "They lined up at 3:45 a.m. for the  Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’",
-   "url": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "2026-12-03T19:44:00Z",
-   "category": "ตลาดและเศรษฐกิจ",
-   "sent": 0,
-   "topics": [],
-   "symbols": []
-  },
-  {
-   "title": "Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials",
-   "url": "https://247wallst.com/investing/2026/12/03/chip-equipment-stocks-just-got-a-big-2027-forecast-from-applied-materials/",
-   "source": "24/7 Wall St.",
-   "time": "2026-12-03T19:42:41Z",
+   "title": "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-salesforce-074600231.html",
+   "source": "Zacks",
+   "time": "2026-12-04T07:46:00Z",
    "category": "หุ้นรายตัว",
    "sent": 0,
    "topics": [
     "ชิป"
    ],
    "symbols": [
-    "AMAT",
-    "ASML"
+    "CRM",
+    "TSM"
    ]
   },
   {
-   "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-   "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+   "title": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
+   "url": "https://stocktwits.com/news-articles/markets/equity/amazon-reportedly-eyes-samsung-and-skhy-for-trainium4-analyst-sees-tsmc-moment-in-memory-s-next-downturn/cN548nFR9rS",
+   "source": "Stocktwits",
+   "time": "2026-12-04T07:31:42Z",
+   "category": "หุ้นรายตัว",
+   "sent": 0,
+   "topics": [
+    "ชิป"
+   ],
+   "symbols": [
+    "AMZN",
+    "TSM"
+   ]
+  },
+  {
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "time": "2026-12-04T07:16:32Z",
+   "category": "ตลาดและเศรษฐกิจ",
+   "sent": 0,
+   "topics": [
+    "AI",
+    "ชิป"
+   ],
+   "symbols": []
+  },
+  {
+   "title": "Who are the winners and losers from the Scottish Budget?",
+   "url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "time": "2026-12-04T06:26:00Z",
+   "category": "ตลาดและเศรษฐกิจ",
+   "sent": 0,
+   "topics": [],
+   "symbols": []
+  },
+  {
+   "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+   "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+   "source": "CNBC",
+   "time": "2026-12-04T06:03:37Z",
+   "category": "ตลาดและเศรษฐกิจ",
+   "sent": -1,
+   "topics": [
+    "เงินเฟ้อ"
+   ],
+   "symbols": []
+  },
+  {
+   "title": "Citi Estimates CN Full-Yr Smartphone Shipments to Drop 15%, Favors Apple Supply Chain",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdkxpVnZwc2tnQ1FzUmF5MVZfRktsSFRnV1p0bEJROGtUN3VNSG1nZ3F5SjB3cE1SVGg4ekxHUm0zdlR1MV9vam5oSlJOWkNLQWJITzdwQ1Mtb1RxSmstU1JrdkI3SHFlZEhOdDFaZ05xOUV1VUZCZnRZRDN4NDAzMFB2eGRUbDdtamNBakF2ZGhxdzctU0FqMlY4ZnZDVmNrYnBuRlBBTlRmcFNwMnNBZXZwa2FfWXQ0bG1SVkhUSWhJR1JIZWNTUXJWVVpTdzRqOWY3MUFGaw?oc=5",
+   "source": "TradingView",
+   "time": "2026-12-04T04:29:00Z",
+   "category": "ธนาคารและนักวิเคราะห์",
+   "sent": -1,
+   "topics": [],
+   "symbols": [
+    "AAPL"
+   ]
+  },
+  {
+   "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+   "url": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
    "source": "MarketWatch",
-   "time": "2026-12-03T19:30:00Z",
+   "time": "2026-12-04T02:34:00Z",
+   "category": "ตลาดและเศรษฐกิจ",
+   "sent": 0,
+   "topics": [],
+   "symbols": []
+  },
+  {
+   "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+   "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+   "source": "CNBC Tech",
+   "time": "2026-12-04T01:57:58Z",
+   "category": "เทคโนโลยี",
+   "sent": 0,
+   "topics": [
+    "ชิป"
+   ],
+   "symbols": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "Number of billionaires hits record high, banking giant says",
+   "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "time": "2026-12-04T01:51:56Z",
+   "category": "ตลาดและเศรษฐกิจ",
+   "sent": 0,
+   "topics": [],
+   "symbols": []
+  },
+  {
+   "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+   "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+   "source": "CNBC Tech",
+   "time": "2026-12-04T01:49:17Z",
+   "category": "เทคโนโลยี",
+   "sent": 0,
+   "topics": [],
+   "symbols": []
+  },
+  {
+   "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+   "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "2026-12-04T01:45:00Z",
    "category": "ตลาดและเศรษฐกิจ",
    "sent": 0,
    "topics": [],
@@ -14325,20 +14411,47 @@
    "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
    "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
    "source": "MarketWatch",
-   "time": "2026-12-03T19:30:00Z",
+   "time": "2026-12-04T01:30:00Z",
    "category": "ตลาดและเศรษฐกิจ",
    "sent": 0,
    "topics": [],
    "symbols": []
   },
   {
-   "title": "Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony",
-   "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-faces-bruising-questions-in-chip-smuggling-testimony-191900277.html",
-   "source": "Yahoo Finance",
-   "time": "2026-12-03T19:19:00Z",
-   "category": "หุ้นรายตัว",
+   "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+   "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
+   "source": "CNBC Tech",
+   "time": "2026-12-04T00:38:44Z",
+   "category": "เทคโนโลยี",
+   "sent": -1,
+   "topics": [],
+   "symbols": [
+    "TSLA"
+   ]
+  },
+  {
+   "title": "Micron shares skyrocket, what you need to know",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQVpFckdlZ0JETjY5Nk1oOFR4LWhIVEtsXzJUMUJrTm9YMFJDd1lEYXNwYW52aDdKN1pCZVNXZnJHaVU1UklHOVRGWE0tbWVBYjNELV94WkZ5YU1fOUtudGZXSS1aQTY2NzVURU9IbUY0Yk5Sa2cxWG1xdGpxQlVTeC05ZWQ0S0wwR3luaVRLbEhWZWxHMVNnYzBNMldWVEdtZWpfX2otbUc?oc=5",
+   "source": "StockStory",
+   "time": "2026-12-04T00:30:01Z",
+   "category": "ธนาคารและนักวิเคราะห์",
    "sent": 0,
    "topics": [
+    "ชิป"
+   ],
+   "symbols": [
+    "MU"
+   ]
+  },
+  {
+   "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
+   "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "2026-12-04T00:17:00Z",
+   "category": "ตลาดและเศรษฐกิจ",
+   "sent": 0,
+   "topics": [
+    "AI",
     "ชิป"
    ],
    "symbols": [
@@ -14346,241 +14459,46 @@
    ]
   },
   {
-   "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-   "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "2026-12-03T19:15:00Z",
-   "category": "ตลาดและเศรษฐกิจ",
-   "sent": 0,
-   "topics": [],
-   "symbols": []
-  },
-  {
-   "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028?",
-   "url": "https://247wallst.com/investing/2026/12/03/taiwan-semiconductor-is-up-24-this-year-can-tsm-stock-hit-wall-streets-590-target-by-2028/",
-   "source": "24/7 Wall St.",
-   "time": "2026-12-03T19:12:44Z",
-   "category": "หุ้นรายตัว",
-   "sent": 0,
-   "topics": [
-    "ชิป"
-   ],
-   "symbols": [
-    "AVGO",
-    "TSM"
-   ]
-  },
-  {
-   "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
-   "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-   "source": "CNBC",
-   "time": "2026-12-03T19:08:31Z",
-   "category": "ตลาดและเศรษฐกิจ",
-   "sent": 0,
-   "topics": [],
-   "symbols": []
-  },
-  {
-   "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html",
-   "source": "Simply Wall St.",
-   "time": "2026-12-03T19:08:25Z",
-   "category": "หุ้นรายตัว",
-   "sent": 0,
-   "topics": [
-    "ชิป"
-   ],
-   "symbols": [
-    "AMD"
-   ]
-  },
-  {
-   "title": "Micron Stock Gets an Upgrade From Goldman. Why the Memory Boom Will Roll On.",
-   "url": "https://www.barrons.com/articles/micron-stock-memory-prices-859441c2?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "time": "2026-12-03T19:06:00Z",
-   "category": "หุ้นรายตัว",
-   "sent": 1,
-   "topics": [
-    "ชิป"
-   ],
-   "symbols": [
-    "MU"
-   ]
-  },
-  {
-   "title": "Meta considers smartphone and 'constellation' of other AI devices",
-   "url": "https://finance.yahoo.com/technology/article/meta-considers-smartphone-and-constellation-of-other-ai-devices-185735414.html",
-   "source": "Yahoo Finance",
-   "time": "2026-12-03T18:57:35Z",
-   "category": "หุ้นรายตัว",
-   "sent": 0,
-   "topics": [
-    "AI"
-   ],
-   "symbols": [
-    "AAPL",
-    "META"
-   ]
-  },
-  {
-   "title": "Trump Set to Attend Chip-Plant Groundbreaking Friday",
-   "url": "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026/card/trump-set-to-attend-chip-plant-groundbreaking-friday-cn8S5bGwXcgF4y7u41Jt?siteid=yhoof2&yptr=yahoo",
-   "source": "The Wall Street Journal",
-   "time": "2026-12-03T18:55:51Z",
-   "category": "หุ้นรายตัว",
-   "sent": 0,
-   "topics": [
-    "ชิป"
-   ],
-   "symbols": [
-    "TSM"
-   ]
-  },
-  {
-   "title": "China seeks to regulate relationships between humans and robots",
-   "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+   "title": "Why people see totally different social media comments",
+   "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Business",
-   "time": "2026-12-03T18:53:03Z",
+   "time": "2026-12-04T00:14:54Z",
    "category": "ตลาดและเศรษฐกิจ",
    "sent": 0,
    "topics": [],
    "symbols": []
   },
   {
-   "title": "Broadcom vs. NVIDIA: One AI Giant May Offer Investors a Better Opportunity Heading Into 2027",
-   "url": "https://www.fool.com/coverage/better-buy/2026/12/03/broadcom-vs-nvidia-one-ai-giant-may-offer-investors-a-better-opportunity-heading-into-2027/",
-   "source": "Motley Fool",
-   "time": "2026-12-03T18:12:17Z",
-   "category": "หุ้นรายตัว",
+   "title": "From spending limits to wacky gifts: What makes a good Secret Santa present?",
+   "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "time": "2026-12-04T00:09:49Z",
+   "category": "ตลาดและเศรษฐกิจ",
+   "sent": 0,
+   "topics": [],
+   "symbols": []
+  },
+  {
+   "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
+   "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
+   "source": "CNBC Tech",
+   "time": "2026-12-03T23:53:46Z",
+   "category": "เทคโนโลยี",
    "sent": 0,
    "topics": [
     "AI",
     "ชิป"
    ],
    "symbols": [
-    "AVGO"
+    "AMZN",
+    "NVDA"
    ]
   },
   {
-   "title": "Lam Research Soars 6% on Bullish Goldman Outlook: Analyst Calls Chip Equipment “the Key Segment”",
-   "url": "https://www.tikr.com/blog/lam-research-soars-6-on-bullish-goldman-outlook-analyst-calls-chip-equipment-the-key-segment?ref=yahoofinance&tlnk=yf-261203-pjgv9834",
-   "source": "TIKR",
-   "time": "2026-12-03T18:04:34Z",
-   "category": "หุ้นรายตัว",
-   "sent": 1,
-   "topics": [
-    "ชิป"
-   ],
-   "symbols": [
-    "ASML",
-    "LRCX"
-   ]
-  },
-  {
-   "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-   "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "time": "2026-12-03T17:49:22Z",
-   "category": "ตลาดและเศรษฐกิจ",
-   "sent": 0,
-   "topics": [],
-   "symbols": []
-  },
-  {
-   "title": "Tesla and SpaceX could merge by Christmas: Report",
-   "url": "https://finance.yahoo.com/technology/article/tesla-and-spacex-could-merge-by-christmas-report-163813606.html",
-   "source": "Yahoo Finance",
-   "time": "2026-12-03T16:38:13Z",
-   "category": "หุ้นรายตัว",
-   "sent": 0,
-   "topics": [],
-   "symbols": [
-    "SPCX",
-    "TSLA"
-   ]
-  },
-  {
-   "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-   "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
-   "source": "Yahoo Finance Video",
-   "time": "2026-12-03T16:33:17Z",
-   "category": "หุ้นรายตัว",
-   "sent": 0,
-   "topics": [
-    "AI"
-   ],
-   "symbols": [
-    "MSFT"
-   ]
-  },
-  {
-   "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-   "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-   "source": "CNBC Tech",
-   "time": "2026-12-03T16:13:18Z",
-   "category": "เทคโนโลยี",
-   "sent": 0,
-   "topics": [],
-   "symbols": []
-  },
-  {
-   "title": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing",
-   "url": "https://247wallst.com/investing/2026/12/03/amd-rises-6-intel-advances-4-as-chip-traders-pick-winners-nvidia-dips-as-jensen-huang-faces-senate-hearing/",
-   "source": "24/7 Wall St.",
-   "time": "2026-12-03T16:05:59Z",
-   "category": "หุ้นรายตัว",
-   "sent": 1,
-   "topics": [
-    "ชิป"
-   ],
-   "symbols": [
-    "AMD",
-    "INTC",
-    "TSM"
-   ]
-  },
-  {
-   "title": "Gold Up 3% To Two-Week High Ahead Of US Jobs Data",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc09McGZ2NFYtUG81ck80ZnlIN2Y3amVNb28zTm9kOS1ZcDJsQ0dqLU83RVA1VE5Pb3AwNXFPYjJaSjM5aUtWTmIxcS1HRkRXXzJhUFZmSkVSbEhDSWRoZkxRLWhibEJWVFhxSFFhS0t3b0IxaG1YZmR2bFJwZWZkZnU2ZHhlLVpNQlFIRWcxY2J3X2pKLWUwMlZ1eWV4WFlmNjA0VlAydThyQXNVbkJ3bDFhQ3Q1WjV5WnIwSQ?oc=5",
-   "source": "Forbes Middle East",
-   "time": "2026-12-03T16:00:35Z",
-   "category": "ตลาดและเศรษฐกิจ",
-   "sent": 0,
-   "topics": [
-    "ทองคำ"
-   ],
-   "symbols": []
-  },
-  {
-   "title": "AI, quantum computing and encryption security explained",
-   "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
-   "source": "CNBC Tech",
-   "time": "2026-12-03T15:59:54Z",
-   "category": "เทคโนโลยี",
-   "sent": 0,
-   "topics": [
-    "AI"
-   ],
-   "symbols": []
-  },
-  {
-   "title": "Why AWS, not Prime packages, could power Amazon stock in 2027",
-   "url": "https://finance.yahoo.com/technology/article/why-aws-not-prime-packages-could-power-amazon-stock-in-2027-155804357.html",
-   "source": "Yahoo Finance",
-   "time": "2026-12-03T15:58:04Z",
-   "category": "หุ้นรายตัว",
-   "sent": 0,
-   "topics": [],
-   "symbols": [
-    "AMZN"
-   ]
-  },
-  {
-   "title": "Why Is Micron Technology Stock Gaining Thursday?",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd2pOQ0ZWX2VUd0JNQmZRWGpxR0hyNWlSckQzd1oxbTBCcmg4TUdPNDlrcWtHSGZicU9HalUyV1FXcFZZa25SODVzeV9nRk1QR3VLWHJYTjFzY3NLcTAzNlZFcHBJRENwdGhkLXNsWlVnQlltVzJRbmJPVGhkOHd4Zk9Ud1NmQ2JQRlN1Q1RkRmp3d0RqR0J5MlUyaGpXcXdqTXFGQ3RFUXlrYU9MbHRQS01icGNrUno5Q2c?oc=5",
-   "source": "Benzinga",
-   "time": "2026-12-03T15:31:35Z",
+   "title": "Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding “Despite a Reversal in Investor Sentiment”",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZnJWRGVyTUZ1YnBvRkpSbjZOcTZ4UGVVaVdTS213ZGJxclVrTC1ZWmF6YVFuZzdWN1RqQWYteWlCcnlDTFdGWk9WT0pNeG5lR2xObkEtMkRkVGNrNlE5N3JUUG9JWW5TZlJTZ2xlTS1ZREx4NE14NnJER3RWZ19mNUZRUndtSGpHVDhJWXZhRy1QTkhiN2NFV1ktYWNJV0ZPQ1ZFVHVtWGxQMFFvQjZuQ2xuSTYwanVKMUFYOTVFemJKYUc3bFlj?oc=5",
+   "source": "TIKR.com",
+   "time": "2026-12-03T23:52:39Z",
    "category": "ธนาคารและนักวิเคราะห์",
    "sent": 1,
    "topics": [
@@ -14591,62 +14509,67 @@
    ]
   },
   {
-   "title": "Salesforce (NYSE:CRM) Shares Gap Down After Analyst Downgrade",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb2xsVGJoZ18ySExGZWMxaDBpVUx6eEZSZUVyVEY0OWxVMy05bmJKQjhaM2xXQ1NnTVZzU2lmQ3Y1TDdhcFhPbldaMG9nOHJFWUJEZjFSbEs1OHlHWTB5ZVk4RmVFbGxEZ094VTBoaHNvV0JScy00V2JrYTQ1Y1MzbW9lOS1iYjhyRTlldUdzd0VYSHFGaFJtcnhaQTkwU2FwSEstMWdOZ2lZWF8wT0ZfRHczZU5Ib3Zwd3Rz?oc=5",
-   "source": "MarketBeat",
-   "time": "2026-12-03T15:30:13Z",
-   "category": "ธนาคารและนักวิเคราะห์",
-   "sent": -1,
-   "topics": [],
-   "symbols": [
-    "CRM"
-   ]
+   "title": "Gold jumps above $3,700 on softer Fed rate outlook, US NFP data looms",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOanljVTg3bG8yb2w2dHJPM2hFRm52RTROcktneUVPTzBpbGlOSWFZSWY5cFpOaHN0LWlBSWMwQkVZNU9uNjk5dXZLVElPV1BXb2o1VjhlLXE1VUtqMkxLTExTTTR5YVk1X2JIdUhhZmNacU9ncENpWmt5RDAtUjhBel9QcGRUcHFHQXpwQ1R5YWJWa1lyMlVNelotV3pWLWRnemtnLXR0MHgzRVEzcnJtWW9vN2lTdHJuM3NaWjlibVhfT3JHdEVkczlpemlrUQ?oc=5",
+   "source": "www.tmgm.com",
+   "time": "2026-12-03T23:47:47Z",
+   "category": "ตลาดและเศรษฐกิจ",
+   "sent": 1,
+   "topics": [
+    "เฟดและดอกเบี้ย",
+    "ทองคำ"
+   ],
+   "symbols": []
   },
   {
-   "title": "Netflix Has Crashed Before. Here’s What Buyers Got After the 2022 Collapse.",
-   "url": "https://247wallst.com/investing/2026/12/03/netflix-has-crashed-before-heres-what-buyers-got-after-the-2022-collapse/",
-   "source": "24/7 Wall St.",
-   "time": "2026-12-03T15:20:25Z",
+   "title": "Netflix Is a Once-in-a-Decade Opportunity at This Price",
+   "url": "https://www.fool.com/investing/2026/12/03/netflix-is-a-once-in-a-decade-opportunity-at-this-price/",
+   "source": "Motley Fool",
+   "time": "2026-12-03T23:47:01Z",
    "category": "หุ้นรายตัว",
-   "sent": -1,
+   "sent": 0,
    "topics": [],
    "symbols": [
     "NFLX"
    ]
   },
   {
-   "title": "UBS Sees Full US-China Tech Decoupling As Unlikely Amid Nvidia AI Chip Scrutiny, Favors Select Tech Leaders",
-   "url": "https://stocktwits.com/news-articles/markets/equity/ubs-sees-full-us-china-tech-decoupling-as-unlikely-amid-nvidia-ai-chip-scrutiny-favors-select-tech-leaders/cN55twsR9AI",
-   "source": "Stocktwits",
-   "time": "2026-12-03T15:15:20Z",
-   "category": "หุ้นรายตัว",
-   "sent": 0,
-   "topics": [
-    "AI",
-    "ชิป"
-   ],
-   "symbols": [
-    "ASML",
-    "NVDA"
-   ]
-  },
-  {
-   "title": "Apple's new iPhone Duo is already showing cracking signs",
-   "url": "https://finance.yahoo.com/video/apples-new-iphone-duo-is-already-showing-cracking-signs-150705968.html",
-   "source": "Yahoo Finance Video",
-   "time": "2026-12-03T15:07:05Z",
-   "category": "หุ้นรายตัว",
+   "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
+   "url": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "2026-12-03T23:23:00Z",
+   "category": "ตลาดและเศรษฐกิจ",
    "sent": 0,
    "topics": [],
    "symbols": [
-    "AAPL"
+    "TSLA"
    ]
   },
   {
-   "title": "Subaru, BMW top Consumer Reports' auto brands again; Tesla notches best-ever finish",
-   "url": "https://finance.yahoo.com/markets/stocks/article/subaru-bmw-top-consumer-reports-auto-brands-again-tesla-notches-best-ever-finish-150000734.html",
-   "source": "Yahoo Finance",
-   "time": "2026-12-03T15:00:00Z",
+   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "2026-12-03T23:15:00Z",
+   "category": "ตลาดและเศรษฐกิจ",
+   "sent": 0,
+   "topics": [],
+   "symbols": []
+  },
+  {
+   "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
+   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-loneliest-man-washington-hearing.html",
+   "source": "CNBC Tech",
+   "time": "2026-12-03T23:12:17Z",
+   "category": "เทคโนโลยี",
+   "sent": 0,
+   "topics": [],
+   "symbols": []
+  },
+  {
+   "title": "Elon Musk: Personal ‘C-3PO or R2-D2’ Optimus robots are coming in a year",
+   "url": "https://finance.yahoo.com/video/elon-musk-personal-c-3po-or-r2-d2-optimus-robots-are-coming-in-a-year-230221865.html",
+   "source": "Yahoo Finance Video",
+   "time": "2026-12-03T23:02:21Z",
    "category": "หุ้นรายตัว",
    "sent": 0,
    "topics": [],
@@ -14655,46 +14578,10 @@
    ]
   },
   {
-   "title": "Tech companies issue urgent call for advanced security over AI threat",
-   "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "time": "2026-12-03T14:55:41Z",
-   "category": "ตลาดและเศรษฐกิจ",
-   "sent": 0,
-   "topics": [
-    "AI"
-   ],
-   "symbols": []
-  },
-  {
-   "title": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips",
-   "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
-   "source": "CNBC Tech",
-   "time": "2026-12-03T14:48:20Z",
-   "category": "เทคโนโลยี",
-   "sent": 0,
-   "topics": [
-    "ชิป"
-   ],
-   "symbols": [
-    "NVDA"
-   ]
-  },
-  {
-   "title": "News Flash: Analysts Just Made A Meaningful Upgrade To Their Jacobs Solutions Inc. (NYSE:J) Forecasts",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ3h0SkpSQ1dFdGhNYXU4eHM2cnhlM0xWRmJkc1hxcGplakRjY2szclZyMHZxQXRPaTJSbW5BUnlCZnlIa2ZVenRSazZOYjg5MXVvTDJvekd1bjludjJJRnVNcG9zMDdoTE1xTWpNU2M0RkdmS2l6UHlkWm82NkNtYl9fbmZQSXBRcS1haEowVW83UGpiaUtTZ0JtdEdPNXM1cDRLbFQyQVZJazN4WDBqRlE2QUhWWnVTRldfc0Q5OEk3MVZVc2x6M3pNS0xPX3JFcUhtbmZra2UzU1HSAeABQVVfeXFMUHJEZlRDcEdxRkVVR2N2ZjFCMTAyQXRDWV8ycUxzcGs0Qi1GTllHVC1mX3BOU1VSRVRFcmpaZnd4RXNZWTJPbTM1RmF3VXBzWUg3TnJHNEdoSGhXUHdsU1cyZDdlWHlFQjE0bld2b05nbW1aSDYtTVBTc1BqQkFqaDlvd3MweUxoOGZ4Wnc0eTNIN0lIa2RrZXdMbncwNEZkY2FUMmZZdGd4eDI3ajZvZG80cVE3cEFTUDF4Y0hrc1BCZ1JHYzN3dk1qT1daZTBMR0ozTk1FSEVwbzRGWi01U1g?oc=5",
-   "source": "Simply Wall St",
-   "time": "2026-12-03T14:48:09Z",
-   "category": "ธนาคารและนักวิเคราะห์",
-   "sent": 1,
-   "topics": [],
-   "symbols": []
-  },
-  {
-   "title": "Tesla shareholder meeting: Will Elon Musk discuss SpaceX merger?",
-   "url": "https://finance.yahoo.com/video/tesla-shareholder-meeting-will-elon-musk-discuss-spacex-merger-144132288.html",
-   "source": "Yahoo Finance Video",
-   "time": "2026-12-03T14:41:32Z",
+   "title": "Tesla leaves shareholders in the dark on potential SpaceX merger",
+   "url": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html",
+   "source": "Yahoo Finance",
+   "time": "2026-12-03T22:58:48Z",
    "category": "หุ้นรายตัว",
    "sent": 0,
    "topics": [],
@@ -14704,43 +14591,114 @@
    ]
   },
   {
-   "title": "Micron Rises 3% on Goldman Sachs Upgrade to Buy and $1,100 Price Target; SanDisk Gains 2%, Western Digital Holds Steady",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeEUzY2U1MkZZUFdwZUcyZkJCU3pJQUl4SUZzUS1WMXZOTlNRdHNmRUduYkowUWxtS1M2ODhuU2NTM2U5b1Z2T09oaV9IVTVUblJKd0xNUjJoUFJvQzVxQV9ZbEJPaW1zdFJoMGt4b09UeUxkYm9WTmFVcWVKWUVXOVA3dkhpUWVJa1gyUGNpLWpKSmlqSVNualBuR2NUSEVvV2NIUXJwcHl5S2NvSlotMXhNWjJra2d4MEVoS1Vfb0hBSWZDeVFsVWlDRFV5eHNjN1NOR1gwdnB4eExyOTMxdjlid3I4VnB0eHlWRWlB?oc=5",
-   "source": "24/7 Wall St.",
-   "time": "2026-12-03T14:09:00Z",
-   "category": "ธนาคารและนักวิเคราะห์",
-   "sent": 1,
+   "title": "What Huang said. What senators asked: Visualization",
+   "url": "https://www.cnbc.com/2026/12/03/what-huang-said-what-senators-asked-visualization.html",
+   "source": "CNBC Tech",
+   "time": "2026-12-03T22:54:10Z",
+   "category": "เทคโนโลยี",
+   "sent": 0,
+   "topics": [],
+   "symbols": []
+  },
+  {
+   "title": "The biggest revelations of Jensen Huang's week in Washington",
+   "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "time": "2026-12-03T22:51:27Z",
+   "category": "ตลาดและเศรษฐกิจ",
+   "sent": 0,
+   "topics": [],
+   "symbols": []
+  },
+  {
+   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+   "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+   "source": "CNBC",
+   "time": "2026-12-03T22:50:01Z",
+   "category": "ตลาดและเศรษฐกิจ",
+   "sent": 0,
+   "topics": [
+    "เฟดและดอกเบี้ย"
+   ],
+   "symbols": []
+  },
+  {
+   "title": "Nvidia admits its chips reach China: What that costs shareholders",
+   "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
+   "source": "Yahoo Finance Video",
+   "time": "2026-12-03T22:13:02Z",
+   "category": "หุ้นรายตัว",
+   "sent": 0,
    "topics": [
     "ชิป"
    ],
    "symbols": [
-    "MU",
-    "SNDK"
+    "NVDA"
+   ]
+  },
+  {
+   "title": "Elon Musk: Tesla FSD will soon let you ‘fall asleep and wake up’ at your destination",
+   "url": "https://finance.yahoo.com/video/elon-musk-tesla-fsd-will-soon-let-you-fall-asleep-and-wake-up-at-your-destination-221334623.html",
+   "source": "Yahoo Finance Video",
+   "time": "2026-12-03T22:11:17Z",
+   "category": "หุ้นรายตัว",
+   "sent": -1,
+   "topics": [],
+   "symbols": [
+    "TSLA"
+   ]
+  },
+  {
+   "title": "Anthropic rises 8%, closing above $111.50 debut price",
+   "url": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
+   "source": "CNBC Tech",
+   "time": "2026-12-03T21:40:08Z",
+   "category": "เทคโนโลยี",
+   "sent": 1,
+   "topics": [],
+   "symbols": []
+  },
+  {
+   "title": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT3dmRDhQSmt0U1Z4NDJBa0Z4YlhuWV91SDEzSEw3X1NKMDN6SWw4TDVhLW56UF9WdkNKUnFsVTRuX3NGVV9VOVZiVEljWVFQa0wtUDRQODVxVHppWVJOeHlBeVhfd3NkLTdINHI2a3NlSnVOV2pZWktudFhCU2xHVTRRZ3NKVmF1NkFtbTNVUnRrcDF6WGwwRjZGM0RoMnRPcHJ3aFQyMGxZazBIR0p3d191ejZkR29PcWJ1TnV5WGJ1cG8?oc=5",
+   "source": "MarketWatch",
+   "time": "2026-12-03T21:33:00Z",
+   "category": "ธนาคารและนักวิเคราะห์",
+   "sent": 0,
+   "topics": [
+    "ชิป"
+   ],
+   "symbols": [
+    "MU"
    ]
   }
  ],
  "analysis": {
   "method": "keywords",
   "counts": {
-   "pos": 9,
-   "neu": 45,
-   "neg": 6
+   "pos": 5,
+   "neu": 40,
+   "neg": 15
   },
   "topics": [
    {
     "name": "ชิป",
-    "count": 20
+    "count": 16
    },
    {
     "name": "AI",
-    "count": 13
-   },
-   {
-    "name": "เฟดและดอกเบี้ย",
-    "count": 2
+    "count": 15
    },
    {
     "name": "ผลประกอบการ",
+    "count": 4
+   },
+   {
+    "name": "เฟดและดอกเบี้ย",
+    "count": 3
+   },
+   {
+    "name": "เงินเฟ้อ",
     "count": 2
    },
    {
@@ -14751,37 +14709,34 @@
   "by_symbol": {
    "NVDA": 0,
    "MSFT": 0,
-   "AAPL": 0,
-   "GOOGL": 0,
-   "META": -1,
-   "AVGO": 0,
-   "AMD": 1,
-   "TSM": 1,
-   "MU": 4,
+   "AAPL": -1,
+   "AVGO": -2,
+   "TSM": 0,
+   "MU": 0,
    "AMZN": 0,
-   "ASML": 1,
+   "ASML": 0,
    "SPCX": 0,
-   "TSLA": 0,
-   "NFLX": -1
+   "TSLA": -2,
+   "NFLX": 0
   }
  },
  "macro": {
   "context": {
    "brent": {
-    "price": 90.12,
-    "chg1m": -13.0
+    "price": 90.69,
+    "chg1m": -4.2
    },
    "gold": {
-    "price": 3766.0,
-    "chg1m": -4.4
+    "price": 3666.6,
+    "chg1m": -10.0
    },
    "y10": {
     "level": 5.08,
-    "chg1m_bp": 12.0
+    "chg1m_bp": 18.0
    },
    "fedfunds": {
     "rate": 3.89,
-    "date": "2026-12-01"
+    "date": "2026-12-02"
    },
    "cpi": {
     "yoy": 4.1,
@@ -14793,52 +14748,52 @@
    {
     "symbol": "NVDA",
     "name": "Nvidia",
-    "b_oil": -0.15,
-    "t_oil": -2.4,
-    "b_y": 0.068,
+    "b_oil": -0.152,
+    "t_oil": -2.5,
+    "b_y": 0.069,
     "t_y": 1.4,
-    "r2": 0.024,
-    "n": 250
+    "r2": 0.025,
+    "n": 251
    },
    {
     "symbol": "MSFT",
     "name": "Microsoft",
-    "b_oil": -0.107,
+    "b_oil": -0.11,
     "t_oil": -2.7,
-    "b_y": 0.049,
-    "t_y": 1.5,
-    "r2": 0.029,
-    "n": 250
+    "b_y": 0.05,
+    "t_y": 1.6,
+    "r2": 0.031,
+    "n": 251
    },
    {
     "symbol": "AAPL",
     "name": "Apple",
-    "b_oil": -0.075,
+    "b_oil": -0.077,
     "t_oil": -2.6,
     "b_y": -0.028,
     "t_y": -1.2,
-    "r2": 0.047,
-    "n": 250
+    "r2": 0.048,
+    "n": 251
    },
    {
     "symbol": "GOOGL",
     "name": "Alphabet",
-    "b_oil": -0.17,
+    "b_oil": -0.171,
     "t_oil": -4.3,
-    "b_y": 0.007,
+    "b_y": 0.008,
     "t_y": 0.2,
-    "r2": 0.076,
-    "n": 250
+    "r2": 0.077,
+    "n": 251
    },
    {
     "symbol": "META",
     "name": "Meta",
-    "b_oil": -0.179,
-    "t_oil": -3.6,
-    "b_y": 0.018,
-    "t_y": 0.4,
-    "r2": 0.053,
-    "n": 250
+    "b_oil": -0.183,
+    "t_oil": -3.7,
+    "b_y": 0.019,
+    "t_y": 0.5,
+    "r2": 0.055,
+    "n": 251
    },
    {
     "symbol": "AVGO",
@@ -14847,18 +14802,18 @@
     "t_oil": -2.8,
     "b_y": 0.1,
     "t_y": 2.2,
-    "r2": 0.037,
-    "n": 250
+    "r2": 0.036,
+    "n": 251
    },
    {
     "symbol": "AMD",
     "name": "AMD",
-    "b_oil": -0.325,
-    "t_oil": -3.7,
-    "b_y": 0.138,
-    "t_y": 2.0,
-    "r2": 0.053,
-    "n": 250
+    "b_oil": -0.32,
+    "t_oil": -3.6,
+    "b_y": 0.136,
+    "t_y": 1.9,
+    "r2": 0.051,
+    "n": 251
    },
    {
     "symbol": "TSM",
@@ -14867,58 +14822,58 @@
     "t_oil": -4.7,
     "b_y": 0.098,
     "t_y": 2.3,
-    "r2": 0.084,
-    "n": 250
+    "r2": 0.083,
+    "n": 251
    },
    {
     "symbol": "MU",
     "name": "Micron",
-    "b_oil": -0.309,
-    "t_oil": -3.0,
-    "b_y": 0.16,
-    "t_y": 2.0,
-    "r2": 0.038,
-    "n": 250
+    "b_oil": -0.305,
+    "t_oil": -2.9,
+    "b_y": 0.159,
+    "t_y": 1.9,
+    "r2": 0.037,
+    "n": 251
    },
    {
     "symbol": "AMZN",
     "name": "Amazon",
-    "b_oil": -0.188,
-    "t_oil": -4.7,
-    "b_y": 0.059,
+    "b_oil": -0.191,
+    "t_oil": -4.8,
+    "b_y": 0.06,
     "t_y": 1.9,
-    "r2": 0.083,
-    "n": 250
+    "r2": 0.085,
+    "n": 251
    },
    {
     "symbol": "ASML",
     "name": "ASML",
-    "b_oil": -0.252,
-    "t_oil": -4.4,
-    "b_y": 0.048,
-    "t_y": 1.1,
-    "r2": 0.073,
-    "n": 250
+    "b_oil": -0.249,
+    "t_oil": -4.3,
+    "b_y": 0.047,
+    "t_y": 1.0,
+    "r2": 0.071,
+    "n": 251
    },
    {
     "symbol": "OKLO",
     "name": "Oklo",
-    "b_oil": -0.207,
+    "b_oil": -0.208,
     "t_oil": -1.9,
     "b_y": -0.137,
     "t_y": -1.6,
     "r2": 0.038,
-    "n": 250
+    "n": 251
    },
    {
     "symbol": "SPCX",
     "name": "SpaceX",
-    "b_oil": -0.426,
+    "b_oil": -0.435,
     "t_oil": -3.0,
-    "b_y": 0.145,
+    "b_y": 0.147,
     "t_y": 1.6,
-    "r2": 0.074,
-    "n": 120
+    "r2": 0.075,
+    "n": 121
    },
    {
     "symbol": "TELO",
@@ -14928,37 +14883,37 @@
     "b_y": -0.066,
     "t_y": -1.0,
     "r2": 0.007,
-    "n": 250
+    "n": 251
    },
    {
     "symbol": "TSLA",
     "name": "Tesla",
-    "b_oil": -0.237,
-    "t_oil": -4.3,
-    "b_y": 0.046,
+    "b_oil": -0.238,
+    "t_oil": -4.4,
+    "b_y": 0.047,
     "t_y": 1.1,
-    "r2": 0.072,
-    "n": 250
+    "r2": 0.073,
+    "n": 251
    },
    {
     "symbol": "NFLX",
     "name": "Netflix",
-    "b_oil": 0.04,
+    "b_oil": 0.039,
     "t_oil": 0.9,
     "b_y": -0.073,
     "t_y": -2.2,
     "r2": 0.019,
-    "n": 250
+    "n": 251
    },
    {
     "symbol": "INTC",
     "name": "Intel",
-    "b_oil": -0.312,
+    "b_oil": -0.309,
     "t_oil": -3.1,
     "b_y": 0.115,
     "t_y": 1.4,
     "r2": 0.037,
-    "n": 250
+    "n": 251
    },
    {
     "symbol": "QCOM",
@@ -14966,79 +14921,79 @@
     "b_oil": -0.131,
     "t_oil": -1.9,
     "b_y": -0.013,
-    "t_y": -0.2,
+    "t_y": -0.3,
     "r2": 0.019,
-    "n": 250
+    "n": 251
    },
    {
     "symbol": "AMAT",
     "name": "Applied Materials",
-    "b_oil": -0.301,
-    "t_oil": -3.9,
+    "b_oil": -0.298,
+    "t_oil": -3.8,
     "b_y": 0.133,
     "t_y": 2.2,
-    "r2": 0.06,
-    "n": 250
+    "r2": 0.059,
+    "n": 251
    },
    {
     "symbol": "LRCX",
     "name": "Lam Research",
-    "b_oil": -0.376,
+    "b_oil": -0.372,
     "t_oil": -4.5,
-    "b_y": 0.137,
+    "b_y": 0.136,
     "t_y": 2.1,
-    "r2": 0.078,
-    "n": 250
+    "r2": 0.076,
+    "n": 251
    },
    {
     "symbol": "KLAC",
     "name": "KLA",
-    "b_oil": -0.244,
-    "t_oil": -3.1,
-    "b_y": 0.076,
+    "b_oil": -0.24,
+    "t_oil": -3.0,
+    "b_y": 0.075,
     "t_y": 1.2,
-    "r2": 0.037,
-    "n": 250
+    "r2": 0.036,
+    "n": 251
    },
    {
     "symbol": "SMCI",
     "name": "Super Micro Computer",
-    "b_oil": -0.247,
+    "b_oil": -0.248,
     "t_oil": -2.2,
     "b_y": -0.035,
     "t_y": -0.4,
-    "r2": 0.026,
-    "n": 250
+    "r2": 0.025,
+    "n": 251
    },
    {
     "symbol": "SNDK",
     "name": "SanDisk",
-    "b_oil": -0.284,
-    "t_oil": -2.2,
-    "b_y": 0.127,
+    "b_oil": -0.271,
+    "t_oil": -2.1,
+    "b_y": 0.124,
     "t_y": 1.2,
-    "r2": 0.02,
-    "n": 250
+    "r2": 0.018,
+    "n": 251
    },
    {
     "symbol": "CRWV",
     "name": "CoreWeave",
-    "b_oil": -0.277,
+    "b_oil": -0.273,
     "t_oil": -2.2,
-    "b_y": 0.188,
+    "b_y": 0.187,
     "t_y": 1.9,
-    "r2": 0.026,
-    "n": 250
+    "r2": 0.025,
+    "n": 251
    },
    {
     "symbol": "NBIS",
     "name": "Nebius",
-    "b_oil": -0.287,
-    "t_oil": -2.1,
-    "b_y": 0.223,
+    "b_oil": -0.276,
+    "t_oil": -2.0,
+    "b_y": 0.22,
     "t_y": 2.0,
-    "r2": 0.024,
-    "n": 250
+    "r2": 0.023,
+    "n": 251
    },
    {
     "symbol": "ORCL",
@@ -15048,67 +15003,67 @@
     "b_y": 0.028,
     "t_y": 0.5,
     "r2": 0.01,
-    "n": 250
+    "n": 251
    },
    {
     "symbol": "PLTR",
     "name": "Palantir",
-    "b_oil": -0.098,
-    "t_oil": -1.3,
+    "b_oil": -0.1,
+    "t_oil": -1.4,
     "b_y": 0.035,
     "t_y": 0.6,
     "r2": 0.007,
-    "n": 250
+    "n": 251
    },
    {
     "symbol": "CRM",
     "name": "Salesforce",
-    "b_oil": 0.05,
-    "t_oil": 0.9,
-    "b_y": -0.04,
-    "t_y": -0.9,
+    "b_oil": 0.045,
+    "t_oil": 0.8,
+    "b_y": -0.039,
+    "t_y": -0.8,
     "r2": 0.004,
-    "n": 250
+    "n": 251
    },
    {
     "symbol": "UBER",
     "name": "Uber",
-    "b_oil": -0.092,
+    "b_oil": -0.093,
     "t_oil": -2.3,
-    "b_y": -0.06,
-    "t_y": -1.9,
-    "r2": 0.051,
-    "n": 250
+    "b_y": -0.059,
+    "t_y": -1.8,
+    "r2": 0.052,
+    "n": 251
    },
    {
     "symbol": "HOOD",
     "name": "Robinhood",
-    "b_oil": -0.208,
-    "t_oil": -2.5,
-    "b_y": -0.021,
+    "b_oil": -0.212,
+    "t_oil": -2.6,
+    "b_y": -0.02,
     "t_y": -0.3,
-    "r2": 0.032,
-    "n": 250
+    "r2": 0.033,
+    "n": 251
    },
    {
     "symbol": "^IXIC",
     "name": "Nasdaq",
-    "b_oil": -0.132,
+    "b_oil": -0.133,
     "t_oil": -5.5,
     "b_y": 0.02,
     "t_y": 1.0,
     "r2": 0.112,
-    "n": 250
+    "n": 251
    },
    {
     "symbol": "^SOX",
     "name": "เซมิคอนดักเตอร์ (SOX)",
-    "b_oil": -0.236,
-    "t_oil": -3.9,
+    "b_oil": -0.233,
+    "t_oil": -3.8,
     "b_y": 0.095,
     "t_y": 2.0,
-    "r2": 0.058,
-    "n": 250
+    "r2": 0.057,
+    "n": 251
    }
   ]
  },
@@ -15167,7 +15122,7 @@
    },
    {
     "name": "VIX (ความชะล่าใจ)",
-    "value": "18.4",
+    "value": "20.5",
     "level": 0,
     "rule": "ตึงตัวเมื่อ ≤ 17 ร้อนแรงเมื่อ ≤ 14",
     "note": "VIX ต่ำมากแปลว่านักลงทุนกังวลน้อย"
@@ -16271,7 +16226,7 @@
     649.46,
     656.63,
     637.88,
-    583.61,
+    583.62,
     571.14,
     580.44,
     538.56,
@@ -16423,7 +16378,7 @@
     741.47,
     727.32,
     699.57,
-    722.4,
+    722.39,
     704.42,
     706.61,
     665.53,
@@ -16687,7 +16642,7 @@
     229.69,
     215.51,
     196.56,
-    192.15,
+    192.16,
     192.73,
     189.47,
     167.19,
@@ -17408,7 +17363,7 @@
     312.44,
     311.7,
     305.72,
-    293.91,
+    293.92,
     311.62,
     325.65,
     331.86,
